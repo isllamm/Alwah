@@ -22,6 +22,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.Card
@@ -33,6 +34,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -41,46 +43,62 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.hafiz.quran.R
 import com.hafiz.quran.domain.model.Surah
 import org.koin.compose.viewmodel.koinViewModel
 
 @Composable
 fun SurahListScreen(
+    juzNumber: Int,
     onSurahClick: (surahId: Int) -> Unit = {},
+    onBackClick: () -> Unit = {},
     viewModel: SurahListViewModel = koinViewModel()
 ) {
+    LaunchedEffect(juzNumber) {
+        viewModel.loadSurahsForJuz(juzNumber)
+    }
+
     val state by viewModel.state.collectAsState()
 
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .padding(top = 16.dp)
+            .padding(top = 8.dp)
     ) {
-        Text(
-            text = stringResource(R.string.juz_amma),
-            style = MaterialTheme.typography.headlineLarge,
-            fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(horizontal = 16.dp)
-        )
+        // Top bar with back button and title
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 4.dp, vertical = 8.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            IconButton(onClick = onBackClick) {
+                Icon(
+                    imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                    contentDescription = "Back"
+                )
+            }
+            Column {
+                Text(
+                    text = stringResource(R.string.juz_number, juzNumber),
+                    style = MaterialTheme.typography.headlineSmall,
+                    fontWeight = FontWeight.Bold
+                )
+                if (state.surahs.isNotEmpty()) {
+                    Text(
+                        text = stringResource(R.string.of_surahs, state.surahs.size),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
+        }
 
-        Spacer(modifier = Modifier.height(4.dp))
-
-        Text(
-            text = "جزء عمّ",
-            style = MaterialTheme.typography.titleMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(horizontal = 16.dp),
-            fontSize = 18.sp
-        )
-
-        Spacer(modifier = Modifier.height(16.dp))
-
+        // Search
         OutlinedTextField(
             value = state.searchQuery,
             onValueChange = { viewModel.onIntent(SurahListIntent.SearchQueryChanged(it)) },
-            placeholder = { Text(stringResource(R.string.search_surahs)) },
+            placeholder = { Text(stringResource(R.string.search_surahs), style = MaterialTheme.typography.bodyMedium) },
             leadingIcon = {
                 Icon(Icons.Filled.Search, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
             },
@@ -110,6 +128,7 @@ fun SurahListScreen(
 
         Spacer(modifier = Modifier.height(12.dp))
 
+        // Surah list
         LazyColumn(
             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)

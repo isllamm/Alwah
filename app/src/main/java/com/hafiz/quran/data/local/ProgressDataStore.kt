@@ -39,7 +39,7 @@ class ProgressDataStore(private val context: Context) {
 
     // Language
     val language: Flow<String> = context.dataStore.data.map { prefs ->
-        prefs[LANGUAGE] ?: "en"
+        prefs[LANGUAGE] ?: "ar"
     }
 
     suspend fun setLanguage(lang: String) {
@@ -103,7 +103,7 @@ class ProgressDataStore(private val context: Context) {
                 .mapValues {
                     try {
                         MemorizationStatus.valueOf(it.value as String)
-                    } catch (e: Exception) {
+                    } catch (_: Exception) {
                         MemorizationStatus.NOT_STARTED
                     }
                 }

@@ -1,731 +1,668 @@
 {
   "surahs": [
-    {
-      "id": 1,
-      "nameArabic": "الفاتحة",
-      "nameEnglish": "Al-Fatiha",
-      "totalAyahs": 7,
-      "juzNumber": 1,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 1,
-          "startAyah": 1,
-          "endAyah": 7,
-          "audioFileName": "s001_001"
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "nameArabic": "النبأ",
-      "nameEnglish": "An-Naba",
-      "totalAyahs": 40,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 78,
-          "startAyah": 1,
-          "endAyah": 10,
-          "audioFileName": "078_001"
-        },
-        {
-          "id": 2,
-          "surahId": 78,
-          "startAyah": 11,
-          "endAyah": 20,
-          "audioFileName": "078_002"
-        },
-        {
-          "id": 3,
-          "surahId": 78,
-          "startAyah": 21,
-          "endAyah": 30,
-          "audioFileName": "078_003"
-        },
-        {
-          "id": 4,
-          "surahId": 78,
-          "startAyah": 31,
-          "endAyah": 40,
-          "audioFileName": "078_004"
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "nameArabic": "النازعات",
-      "nameEnglish": "An-Naziat",
-      "totalAyahs": 46,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 79,
-          "startAyah": 1,
-          "endAyah": 14,
-          "audioFileName": "079_001"
-        },
-        {
-          "id": 2,
-          "surahId": 79,
-          "startAyah": 15,
-          "endAyah": 26,
-          "audioFileName": "079_002"
-        },
-        {
-          "id": 3,
-          "surahId": 79,
-          "startAyah": 27,
-          "endAyah": 36,
-          "audioFileName": "079_003"
-        },
-        {
-          "id": 4,
-          "surahId": 79,
-          "startAyah": 37,
-          "endAyah": 46,
-          "audioFileName": "079_004"
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "nameArabic": "عبس",
-      "nameEnglish": "Abasa",
-      "totalAyahs": 42,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 80,
-          "startAyah": 1,
-          "endAyah": 16,
-          "audioFileName": "080_001"
-        },
-        {
-          "id": 2,
-          "surahId": 80,
-          "startAyah": 17,
-          "endAyah": 32,
-          "audioFileName": "080_002"
-        },
-        {
-          "id": 3,
-          "surahId": 80,
-          "startAyah": 33,
-          "endAyah": 42,
-          "audioFileName": "080_003"
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "nameArabic": "التكوير",
-      "nameEnglish": "At-Takwir",
-      "totalAyahs": 29,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 81,
-          "startAyah": 1,
-          "endAyah": 14,
-          "audioFileName": "081_001"
-        },
-        {
-          "id": 2,
-          "surahId": 81,
-          "startAyah": 15,
-          "endAyah": 29,
-          "audioFileName": "081_002"
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "nameArabic": "الانفطار",
-      "nameEnglish": "Al-Infitar",
-      "totalAyahs": 19,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 82,
-          "startAyah": 1,
-          "endAyah": 10,
-          "audioFileName": "082_001"
-        },
-        {
-          "id": 2,
-          "surahId": 82,
-          "startAyah": 11,
-          "endAyah": 19,
-          "audioFileName": "082_002"
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "nameArabic": "المطففين",
-      "nameEnglish": "Al-Mutaffifin",
-      "totalAyahs": 36,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 83,
-          "startAyah": 1,
-          "endAyah": 12,
-          "audioFileName": "083_001"
-        },
-        {
-          "id": 2,
-          "surahId": 83,
-          "startAyah": 13,
-          "endAyah": 24,
-          "audioFileName": "083_002"
-        },
-        {
-          "id": 3,
-          "surahId": 83,
-          "startAyah": 25,
-          "endAyah": 36,
-          "audioFileName": "083_003"
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "nameArabic": "الانشقاق",
-      "nameEnglish": "Al-Inshiqaq",
-      "totalAyahs": 25,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 84,
-          "startAyah": 1,
-          "endAyah": 13,
-          "audioFileName": "084_001"
-        },
-        {
-          "id": 2,
-          "surahId": 84,
-          "startAyah": 14,
-          "endAyah": 25,
-          "audioFileName": "084_002"
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "nameArabic": "البروج",
-      "nameEnglish": "Al-Buruj",
-      "totalAyahs": 22,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 85,
-          "startAyah": 1,
-          "endAyah": 11,
-          "audioFileName": "085_001"
-        },
-        {
-          "id": 2,
-          "surahId": 85,
-          "startAyah": 12,
-          "endAyah": 22,
-          "audioFileName": "085_002"
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "nameArabic": "الطارق",
-      "nameEnglish": "At-Tariq",
-      "totalAyahs": 17,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 86,
-          "startAyah": 1,
-          "endAyah": 17,
-          "audioFileName": "086_001"
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "nameArabic": "الأعلى",
-      "nameEnglish": "Al-Ala",
-      "totalAyahs": 19,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 87,
-          "startAyah": 1,
-          "endAyah": 19,
-          "audioFileName": "087_001"
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "nameArabic": "الغاشية",
-      "nameEnglish": "Al-Ghashiyah",
-      "totalAyahs": 26,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 88,
-          "startAyah": 1,
-          "endAyah": 13,
-          "audioFileName": "088_001"
-        },
-        {
-          "id": 2,
-          "surahId": 88,
-          "startAyah": 14,
-          "endAyah": 26,
-          "audioFileName": "088_002"
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "nameArabic": "الفجر",
-      "nameEnglish": "Al-Fajr",
-      "totalAyahs": 30,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 89,
-          "startAyah": 1,
-          "endAyah": 14,
-          "audioFileName": "089_001"
-        },
-        {
-          "id": 2,
-          "surahId": 89,
-          "startAyah": 15,
-          "endAyah": 30,
-          "audioFileName": "089_002"
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "nameArabic": "البلد",
-      "nameEnglish": "Al-Balad",
-      "totalAyahs": 20,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 90,
-          "startAyah": 1,
-          "endAyah": 20,
-          "audioFileName": "090_001"
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "nameArabic": "الشمس",
-      "nameEnglish": "Ash-Shams",
-      "totalAyahs": 15,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 91,
-          "startAyah": 1,
-          "endAyah": 15,
-          "audioFileName": "091_001"
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "nameArabic": "الليل",
-      "nameEnglish": "Al-Lail",
-      "totalAyahs": 21,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 92,
-          "startAyah": 1,
-          "endAyah": 21,
-          "audioFileName": "092_001"
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "nameArabic": "الضحى",
-      "nameEnglish": "Ad-Duha",
-      "totalAyahs": 11,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 93,
-          "startAyah": 1,
-          "endAyah": 11,
-          "audioFileName": "093_001"
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "nameArabic": "الشرح",
-      "nameEnglish": "Ash-Sharh",
-      "totalAyahs": 8,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 94,
-          "startAyah": 1,
-          "endAyah": 8,
-          "audioFileName": "094_001"
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "nameArabic": "التين",
-      "nameEnglish": "At-Tin",
-      "totalAyahs": 8,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 95,
-          "startAyah": 1,
-          "endAyah": 8,
-          "audioFileName": "095_001"
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "nameArabic": "العلق",
-      "nameEnglish": "Al-Alaq",
-      "totalAyahs": 19,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 96,
-          "startAyah": 1,
-          "endAyah": 19,
-          "audioFileName": "096_001"
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "nameArabic": "القدر",
-      "nameEnglish": "Al-Qadr",
-      "totalAyahs": 5,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 97,
-          "startAyah": 1,
-          "endAyah": 5,
-          "audioFileName": "s097_001"
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "nameArabic": "البينة",
-      "nameEnglish": "Al-Bayyinah",
-      "totalAyahs": 8,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 98,
-          "startAyah": 1,
-          "endAyah": 4,
-          "audioFileName": "s098_001"
-        },
-        {
-          "id": 2,
-          "surahId": 98,
-          "startAyah": 5,
-          "endAyah": 8,
-          "audioFileName": "s098_002"
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "nameArabic": "الزلزلة",
-      "nameEnglish": "Az-Zalzalah",
-      "totalAyahs": 8,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 99,
-          "startAyah": 1,
-          "endAyah": 8,
-          "audioFileName": "s099_001"
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "nameArabic": "العاديات",
-      "nameEnglish": "Al-Adiyat",
-      "totalAyahs": 11,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 100,
-          "startAyah": 1,
-          "endAyah": 11,
-          "audioFileName": "s100_001"
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "nameArabic": "القارعة",
-      "nameEnglish": "Al-Qariah",
-      "totalAyahs": 11,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 101,
-          "startAyah": 1,
-          "endAyah": 11,
-          "audioFileName": "s101_001"
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "nameArabic": "التكاثر",
-      "nameEnglish": "At-Takathur",
-      "totalAyahs": 8,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 102,
-          "startAyah": 1,
-          "endAyah": 8,
-          "audioFileName": "s102_001"
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "nameArabic": "العصر",
-      "nameEnglish": "Al-Asr",
-      "totalAyahs": 3,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 103,
-          "startAyah": 1,
-          "endAyah": 3,
-          "audioFileName": "s103_001"
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "nameArabic": "الهمزة",
-      "nameEnglish": "Al-Humazah",
-      "totalAyahs": 9,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 104,
-          "startAyah": 1,
-          "endAyah": 9,
-          "audioFileName": "s104_001"
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "nameArabic": "الفيل",
-      "nameEnglish": "Al-Fil",
-      "totalAyahs": 5,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 105,
-          "startAyah": 1,
-          "endAyah": 5,
-          "audioFileName": "s105_001"
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "nameArabic": "قريش",
-      "nameEnglish": "Quraysh",
-      "totalAyahs": 4,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 106,
-          "startAyah": 1,
-          "endAyah": 4,
-          "audioFileName": "106_001"
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "nameArabic": "الماعون",
-      "nameEnglish": "Al-Maun",
-      "totalAyahs": 7,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 107,
-          "startAyah": 1,
-          "endAyah": 7,
-          "audioFileName": "107_001"
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "nameArabic": "الكوثر",
-      "nameEnglish": "Al-Kawthar",
-      "totalAyahs": 3,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 108,
-          "startAyah": 1,
-          "endAyah": 3,
-          "audioFileName": "s108_001"
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "nameArabic": "الكافرون",
-      "nameEnglish": "Al-Kafirun",
-      "totalAyahs": 6,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 109,
-          "startAyah": 1,
-          "endAyah": 6,
-          "audioFileName": "s109_001"
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "nameArabic": "النصر",
-      "nameEnglish": "An-Nasr",
-      "totalAyahs": 3,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 110,
-          "startAyah": 1,
-          "endAyah": 3,
-          "audioFileName": "s110_001"
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "nameArabic": "المسد",
-      "nameEnglish": "Al-Masad",
-      "totalAyahs": 5,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 111,
-          "startAyah": 1,
-          "endAyah": 5,
-          "audioFileName": "s111_001"
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "nameArabic": "الاخلاص",
-      "nameEnglish": "Al-Ikhlas",
-      "totalAyahs": 4,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 112,
-          "startAyah": 1,
-          "endAyah": 4,
-          "audioFileName": "s112_001"
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "nameArabic": "الفلق",
-      "nameEnglish": "Al-Falaq",
-      "totalAyahs": 5,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 113,
-          "startAyah": 1,
-          "endAyah": 5,
-          "audioFileName": "s113_001"
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "nameArabic": "الناس",
-      "nameEnglish": "An-Nas",
-      "totalAyahs": 6,
-      "juzNumber": 30,
-      "sections": [
-        {
-          "id": 1,
-          "surahId": 114,
-          "startAyah": 1,
-          "endAyah": 6,
-          "audioFileName": "s114_001"
-        }
-      ]
-    }
+    {"id":1,"nameArabic":"الفاتحة","nameEnglish":"Al-Fatiha","totalAyahs":7,"juzNumber":1,"sections":[
+      {"id":1,"surahId":1,"startAyah":1,"endAyah":7,"audioFileName":"s001_001"}
+    ]},
+    {"id":2,"nameArabic":"البقرة","nameEnglish":"Al-Baqarah","totalAyahs":286,"juzNumber":1,"sections":[
+      {"id":1,"surahId":2,"startAyah":1,"endAyah":20,"audioFileName":"002_001"},
+      {"id":2,"surahId":2,"startAyah":21,"endAyah":39,"audioFileName":"002_002"},
+      {"id":3,"surahId":2,"startAyah":40,"endAyah":58,"audioFileName":"002_003"},
+      {"id":4,"surahId":2,"startAyah":59,"endAyah":77,"audioFileName":"002_004"},
+      {"id":5,"surahId":2,"startAyah":78,"endAyah":96,"audioFileName":"002_005"},
+      {"id":6,"surahId":2,"startAyah":97,"endAyah":115,"audioFileName":"002_006"},
+      {"id":7,"surahId":2,"startAyah":116,"endAyah":134,"audioFileName":"002_007"},
+      {"id":8,"surahId":2,"startAyah":135,"endAyah":153,"audioFileName":"002_008"},
+      {"id":9,"surahId":2,"startAyah":154,"endAyah":172,"audioFileName":"002_009"},
+      {"id":10,"surahId":2,"startAyah":173,"endAyah":191,"audioFileName":"002_010"},
+      {"id":11,"surahId":2,"startAyah":192,"endAyah":210,"audioFileName":"002_011"},
+      {"id":12,"surahId":2,"startAyah":211,"endAyah":229,"audioFileName":"002_012"},
+      {"id":13,"surahId":2,"startAyah":230,"endAyah":248,"audioFileName":"002_013"},
+      {"id":14,"surahId":2,"startAyah":249,"endAyah":267,"audioFileName":"002_014"},
+      {"id":15,"surahId":2,"startAyah":268,"endAyah":286,"audioFileName":"002_015"}
+    ]},
+    {"id":3,"nameArabic":"آل عمران","nameEnglish":"Aal-Imran","totalAyahs":200,"juzNumber":3,"sections":[
+      {"id":1,"surahId":3,"startAyah":1,"endAyah":20,"audioFileName":"003_001"},
+      {"id":2,"surahId":3,"startAyah":21,"endAyah":40,"audioFileName":"003_002"},
+      {"id":3,"surahId":3,"startAyah":41,"endAyah":60,"audioFileName":"003_003"},
+      {"id":4,"surahId":3,"startAyah":61,"endAyah":80,"audioFileName":"003_004"},
+      {"id":5,"surahId":3,"startAyah":81,"endAyah":100,"audioFileName":"003_005"},
+      {"id":6,"surahId":3,"startAyah":101,"endAyah":120,"audioFileName":"003_006"},
+      {"id":7,"surahId":3,"startAyah":121,"endAyah":140,"audioFileName":"003_007"},
+      {"id":8,"surahId":3,"startAyah":141,"endAyah":160,"audioFileName":"003_008"},
+      {"id":9,"surahId":3,"startAyah":161,"endAyah":180,"audioFileName":"003_009"},
+      {"id":10,"surahId":3,"startAyah":181,"endAyah":200,"audioFileName":"003_010"}
+    ]},
+    {"id":4,"nameArabic":"النساء","nameEnglish":"An-Nisa","totalAyahs":176,"juzNumber":4,"sections":[
+      {"id":1,"surahId":4,"startAyah":1,"endAyah":20,"audioFileName":"004_001"},
+      {"id":2,"surahId":4,"startAyah":21,"endAyah":40,"audioFileName":"004_002"},
+      {"id":3,"surahId":4,"startAyah":41,"endAyah":60,"audioFileName":"004_003"},
+      {"id":4,"surahId":4,"startAyah":61,"endAyah":80,"audioFileName":"004_004"},
+      {"id":5,"surahId":4,"startAyah":81,"endAyah":100,"audioFileName":"004_005"},
+      {"id":6,"surahId":4,"startAyah":101,"endAyah":119,"audioFileName":"004_006"},
+      {"id":7,"surahId":4,"startAyah":120,"endAyah":138,"audioFileName":"004_007"},
+      {"id":8,"surahId":4,"startAyah":139,"endAyah":157,"audioFileName":"004_008"},
+      {"id":9,"surahId":4,"startAyah":158,"endAyah":176,"audioFileName":"004_009"}
+    ]},
+    {"id":5,"nameArabic":"المائدة","nameEnglish":"Al-Maidah","totalAyahs":120,"juzNumber":6,"sections":[
+      {"id":1,"surahId":5,"startAyah":1,"endAyah":15,"audioFileName":"005_001"},
+      {"id":2,"surahId":5,"startAyah":16,"endAyah":30,"audioFileName":"005_002"},
+      {"id":3,"surahId":5,"startAyah":31,"endAyah":45,"audioFileName":"005_003"},
+      {"id":4,"surahId":5,"startAyah":46,"endAyah":60,"audioFileName":"005_004"},
+      {"id":5,"surahId":5,"startAyah":61,"endAyah":75,"audioFileName":"005_005"},
+      {"id":6,"surahId":5,"startAyah":76,"endAyah":90,"audioFileName":"005_006"},
+      {"id":7,"surahId":5,"startAyah":91,"endAyah":105,"audioFileName":"005_007"},
+      {"id":8,"surahId":5,"startAyah":106,"endAyah":120,"audioFileName":"005_008"}
+    ]},
+    {"id":6,"nameArabic":"الأنعام","nameEnglish":"Al-Anam","totalAyahs":165,"juzNumber":7,"sections":[
+      {"id":1,"surahId":6,"startAyah":1,"endAyah":19,"audioFileName":"006_001"},
+      {"id":2,"surahId":6,"startAyah":20,"endAyah":38,"audioFileName":"006_002"},
+      {"id":3,"surahId":6,"startAyah":39,"endAyah":57,"audioFileName":"006_003"},
+      {"id":4,"surahId":6,"startAyah":58,"endAyah":75,"audioFileName":"006_004"},
+      {"id":5,"surahId":6,"startAyah":76,"endAyah":93,"audioFileName":"006_005"},
+      {"id":6,"surahId":6,"startAyah":94,"endAyah":111,"audioFileName":"006_006"},
+      {"id":7,"surahId":6,"startAyah":112,"endAyah":129,"audioFileName":"006_007"},
+      {"id":8,"surahId":6,"startAyah":130,"endAyah":147,"audioFileName":"006_008"},
+      {"id":9,"surahId":6,"startAyah":148,"endAyah":165,"audioFileName":"006_009"}
+    ]},
+    {"id":7,"nameArabic":"الأعراف","nameEnglish":"Al-Araf","totalAyahs":206,"juzNumber":8,"sections":[
+      {"id":1,"surahId":7,"startAyah":1,"endAyah":19,"audioFileName":"007_001"},
+      {"id":2,"surahId":7,"startAyah":20,"endAyah":38,"audioFileName":"007_002"},
+      {"id":3,"surahId":7,"startAyah":39,"endAyah":57,"audioFileName":"007_003"},
+      {"id":4,"surahId":7,"startAyah":58,"endAyah":76,"audioFileName":"007_004"},
+      {"id":5,"surahId":7,"startAyah":77,"endAyah":95,"audioFileName":"007_005"},
+      {"id":6,"surahId":7,"startAyah":96,"endAyah":114,"audioFileName":"007_006"},
+      {"id":7,"surahId":7,"startAyah":115,"endAyah":133,"audioFileName":"007_007"},
+      {"id":8,"surahId":7,"startAyah":134,"endAyah":152,"audioFileName":"007_008"},
+      {"id":9,"surahId":7,"startAyah":153,"endAyah":170,"audioFileName":"007_009"},
+      {"id":10,"surahId":7,"startAyah":171,"endAyah":188,"audioFileName":"007_010"},
+      {"id":11,"surahId":7,"startAyah":189,"endAyah":206,"audioFileName":"007_011"}
+    ]},
+    {"id":8,"nameArabic":"الأنفال","nameEnglish":"Al-Anfal","totalAyahs":75,"juzNumber":9,"sections":[
+      {"id":1,"surahId":8,"startAyah":1,"endAyah":15,"audioFileName":"008_001"},
+      {"id":2,"surahId":8,"startAyah":16,"endAyah":30,"audioFileName":"008_002"},
+      {"id":3,"surahId":8,"startAyah":31,"endAyah":45,"audioFileName":"008_003"},
+      {"id":4,"surahId":8,"startAyah":46,"endAyah":60,"audioFileName":"008_004"},
+      {"id":5,"surahId":8,"startAyah":61,"endAyah":75,"audioFileName":"008_005"}
+    ]},
+    {"id":9,"nameArabic":"التوبة","nameEnglish":"At-Tawbah","totalAyahs":129,"juzNumber":10,"sections":[
+      {"id":1,"surahId":9,"startAyah":1,"endAyah":15,"audioFileName":"009_001"},
+      {"id":2,"surahId":9,"startAyah":16,"endAyah":30,"audioFileName":"009_002"},
+      {"id":3,"surahId":9,"startAyah":31,"endAyah":45,"audioFileName":"009_003"},
+      {"id":4,"surahId":9,"startAyah":46,"endAyah":59,"audioFileName":"009_004"},
+      {"id":5,"surahId":9,"startAyah":60,"endAyah":73,"audioFileName":"009_005"},
+      {"id":6,"surahId":9,"startAyah":74,"endAyah":87,"audioFileName":"009_006"},
+      {"id":7,"surahId":9,"startAyah":88,"endAyah":101,"audioFileName":"009_007"},
+      {"id":8,"surahId":9,"startAyah":102,"endAyah":115,"audioFileName":"009_008"},
+      {"id":9,"surahId":9,"startAyah":116,"endAyah":129,"audioFileName":"009_009"}
+    ]},
+    {"id":10,"nameArabic":"يونس","nameEnglish":"Yunus","totalAyahs":109,"juzNumber":11,"sections":[
+      {"id":1,"surahId":10,"startAyah":1,"endAyah":14,"audioFileName":"010_001"},
+      {"id":2,"surahId":10,"startAyah":15,"endAyah":28,"audioFileName":"010_002"},
+      {"id":3,"surahId":10,"startAyah":29,"endAyah":42,"audioFileName":"010_003"},
+      {"id":4,"surahId":10,"startAyah":43,"endAyah":56,"audioFileName":"010_004"},
+      {"id":5,"surahId":10,"startAyah":57,"endAyah":70,"audioFileName":"010_005"},
+      {"id":6,"surahId":10,"startAyah":71,"endAyah":83,"audioFileName":"010_006"},
+      {"id":7,"surahId":10,"startAyah":84,"endAyah":96,"audioFileName":"010_007"},
+      {"id":8,"surahId":10,"startAyah":97,"endAyah":109,"audioFileName":"010_008"}
+    ]},
+    {"id":11,"nameArabic":"هود","nameEnglish":"Hud","totalAyahs":123,"juzNumber":12,"sections":[
+      {"id":1,"surahId":11,"startAyah":1,"endAyah":14,"audioFileName":"011_001"},
+      {"id":2,"surahId":11,"startAyah":15,"endAyah":28,"audioFileName":"011_002"},
+      {"id":3,"surahId":11,"startAyah":29,"endAyah":42,"audioFileName":"011_003"},
+      {"id":4,"surahId":11,"startAyah":43,"endAyah":56,"audioFileName":"011_004"},
+      {"id":5,"surahId":11,"startAyah":57,"endAyah":70,"audioFileName":"011_005"},
+      {"id":6,"surahId":11,"startAyah":71,"endAyah":84,"audioFileName":"011_006"},
+      {"id":7,"surahId":11,"startAyah":85,"endAyah":97,"audioFileName":"011_007"},
+      {"id":8,"surahId":11,"startAyah":98,"endAyah":110,"audioFileName":"011_008"},
+      {"id":9,"surahId":11,"startAyah":111,"endAyah":123,"audioFileName":"011_009"}
+    ]},
+    {"id":12,"nameArabic":"يوسف","nameEnglish":"Yusuf","totalAyahs":111,"juzNumber":12,"sections":[
+      {"id":1,"surahId":12,"startAyah":1,"endAyah":14,"audioFileName":"012_001"},
+      {"id":2,"surahId":12,"startAyah":15,"endAyah":28,"audioFileName":"012_002"},
+      {"id":3,"surahId":12,"startAyah":29,"endAyah":42,"audioFileName":"012_003"},
+      {"id":4,"surahId":12,"startAyah":43,"endAyah":56,"audioFileName":"012_004"},
+      {"id":5,"surahId":12,"startAyah":57,"endAyah":70,"audioFileName":"012_005"},
+      {"id":6,"surahId":12,"startAyah":71,"endAyah":84,"audioFileName":"012_006"},
+      {"id":7,"surahId":12,"startAyah":85,"endAyah":98,"audioFileName":"012_007"},
+      {"id":8,"surahId":12,"startAyah":99,"endAyah":111,"audioFileName":"012_008"}
+    ]},
+    {"id":13,"nameArabic":"الرعد","nameEnglish":"Ar-Rad","totalAyahs":43,"juzNumber":13,"sections":[
+      {"id":1,"surahId":13,"startAyah":1,"endAyah":15,"audioFileName":"013_001"},
+      {"id":2,"surahId":13,"startAyah":16,"endAyah":29,"audioFileName":"013_002"},
+      {"id":3,"surahId":13,"startAyah":30,"endAyah":43,"audioFileName":"013_003"}
+    ]},
+    {"id":14,"nameArabic":"إبراهيم","nameEnglish":"Ibrahim","totalAyahs":52,"juzNumber":13,"sections":[
+      {"id":1,"surahId":14,"startAyah":1,"endAyah":13,"audioFileName":"014_001"},
+      {"id":2,"surahId":14,"startAyah":14,"endAyah":26,"audioFileName":"014_002"},
+      {"id":3,"surahId":14,"startAyah":27,"endAyah":39,"audioFileName":"014_003"},
+      {"id":4,"surahId":14,"startAyah":40,"endAyah":52,"audioFileName":"014_004"}
+    ]},
+    {"id":15,"nameArabic":"الحجر","nameEnglish":"Al-Hijr","totalAyahs":99,"juzNumber":14,"sections":[
+      {"id":1,"surahId":15,"startAyah":1,"endAyah":15,"audioFileName":"015_001"},
+      {"id":2,"surahId":15,"startAyah":16,"endAyah":29,"audioFileName":"015_002"},
+      {"id":3,"surahId":15,"startAyah":30,"endAyah":43,"audioFileName":"015_003"},
+      {"id":4,"surahId":15,"startAyah":44,"endAyah":57,"audioFileName":"015_004"},
+      {"id":5,"surahId":15,"startAyah":58,"endAyah":71,"audioFileName":"015_005"},
+      {"id":6,"surahId":15,"startAyah":72,"endAyah":85,"audioFileName":"015_006"},
+      {"id":7,"surahId":15,"startAyah":86,"endAyah":99,"audioFileName":"015_007"}
+    ]},
+    {"id":16,"nameArabic":"النحل","nameEnglish":"An-Nahl","totalAyahs":128,"juzNumber":14,"sections":[
+      {"id":1,"surahId":16,"startAyah":1,"endAyah":15,"audioFileName":"016_001"},
+      {"id":2,"surahId":16,"startAyah":16,"endAyah":30,"audioFileName":"016_002"},
+      {"id":3,"surahId":16,"startAyah":31,"endAyah":44,"audioFileName":"016_003"},
+      {"id":4,"surahId":16,"startAyah":45,"endAyah":58,"audioFileName":"016_004"},
+      {"id":5,"surahId":16,"startAyah":59,"endAyah":72,"audioFileName":"016_005"},
+      {"id":6,"surahId":16,"startAyah":73,"endAyah":86,"audioFileName":"016_006"},
+      {"id":7,"surahId":16,"startAyah":87,"endAyah":100,"audioFileName":"016_007"},
+      {"id":8,"surahId":16,"startAyah":101,"endAyah":114,"audioFileName":"016_008"},
+      {"id":9,"surahId":16,"startAyah":115,"endAyah":128,"audioFileName":"016_009"}
+    ]},
+    {"id":17,"nameArabic":"الإسراء","nameEnglish":"Al-Isra","totalAyahs":111,"juzNumber":15,"sections":[
+      {"id":1,"surahId":17,"startAyah":1,"endAyah":14,"audioFileName":"017_001"},
+      {"id":2,"surahId":17,"startAyah":15,"endAyah":28,"audioFileName":"017_002"},
+      {"id":3,"surahId":17,"startAyah":29,"endAyah":42,"audioFileName":"017_003"},
+      {"id":4,"surahId":17,"startAyah":43,"endAyah":56,"audioFileName":"017_004"},
+      {"id":5,"surahId":17,"startAyah":57,"endAyah":70,"audioFileName":"017_005"},
+      {"id":6,"surahId":17,"startAyah":71,"endAyah":84,"audioFileName":"017_006"},
+      {"id":7,"surahId":17,"startAyah":85,"endAyah":98,"audioFileName":"017_007"},
+      {"id":8,"surahId":17,"startAyah":99,"endAyah":111,"audioFileName":"017_008"}
+    ]},
+    {"id":18,"nameArabic":"الكهف","nameEnglish":"Al-Kahf","totalAyahs":110,"juzNumber":15,"sections":[
+      {"id":1,"surahId":18,"startAyah":1,"endAyah":14,"audioFileName":"018_001"},
+      {"id":2,"surahId":18,"startAyah":15,"endAyah":28,"audioFileName":"018_002"},
+      {"id":3,"surahId":18,"startAyah":29,"endAyah":42,"audioFileName":"018_003"},
+      {"id":4,"surahId":18,"startAyah":43,"endAyah":56,"audioFileName":"018_004"},
+      {"id":5,"surahId":18,"startAyah":57,"endAyah":70,"audioFileName":"018_005"},
+      {"id":6,"surahId":18,"startAyah":71,"endAyah":84,"audioFileName":"018_006"},
+      {"id":7,"surahId":18,"startAyah":85,"endAyah":97,"audioFileName":"018_007"},
+      {"id":8,"surahId":18,"startAyah":98,"endAyah":110,"audioFileName":"018_008"}
+    ]},
+    {"id":19,"nameArabic":"مريم","nameEnglish":"Maryam","totalAyahs":98,"juzNumber":16,"sections":[
+      {"id":1,"surahId":19,"startAyah":1,"endAyah":14,"audioFileName":"019_001"},
+      {"id":2,"surahId":19,"startAyah":15,"endAyah":28,"audioFileName":"019_002"},
+      {"id":3,"surahId":19,"startAyah":29,"endAyah":42,"audioFileName":"019_003"},
+      {"id":4,"surahId":19,"startAyah":43,"endAyah":56,"audioFileName":"019_004"},
+      {"id":5,"surahId":19,"startAyah":57,"endAyah":70,"audioFileName":"019_005"},
+      {"id":6,"surahId":19,"startAyah":71,"endAyah":84,"audioFileName":"019_006"},
+      {"id":7,"surahId":19,"startAyah":85,"endAyah":98,"audioFileName":"019_007"}
+    ]},
+    {"id":20,"nameArabic":"طه","nameEnglish":"Ta-Ha","totalAyahs":135,"juzNumber":16,"sections":[
+      {"id":1,"surahId":20,"startAyah":1,"endAyah":15,"audioFileName":"020_001"},
+      {"id":2,"surahId":20,"startAyah":16,"endAyah":30,"audioFileName":"020_002"},
+      {"id":3,"surahId":20,"startAyah":31,"endAyah":45,"audioFileName":"020_003"},
+      {"id":4,"surahId":20,"startAyah":46,"endAyah":60,"audioFileName":"020_004"},
+      {"id":5,"surahId":20,"startAyah":61,"endAyah":75,"audioFileName":"020_005"},
+      {"id":6,"surahId":20,"startAyah":76,"endAyah":90,"audioFileName":"020_006"},
+      {"id":7,"surahId":20,"startAyah":91,"endAyah":105,"audioFileName":"020_007"},
+      {"id":8,"surahId":20,"startAyah":106,"endAyah":120,"audioFileName":"020_008"},
+      {"id":9,"surahId":20,"startAyah":121,"endAyah":135,"audioFileName":"020_009"}
+    ]},
+    {"id":21,"nameArabic":"الأنبياء","nameEnglish":"Al-Anbiya","totalAyahs":112,"juzNumber":17,"sections":[
+      {"id":1,"surahId":21,"startAyah":1,"endAyah":14,"audioFileName":"021_001"},
+      {"id":2,"surahId":21,"startAyah":15,"endAyah":28,"audioFileName":"021_002"},
+      {"id":3,"surahId":21,"startAyah":29,"endAyah":42,"audioFileName":"021_003"},
+      {"id":4,"surahId":21,"startAyah":43,"endAyah":56,"audioFileName":"021_004"},
+      {"id":5,"surahId":21,"startAyah":57,"endAyah":70,"audioFileName":"021_005"},
+      {"id":6,"surahId":21,"startAyah":71,"endAyah":84,"audioFileName":"021_006"},
+      {"id":7,"surahId":21,"startAyah":85,"endAyah":98,"audioFileName":"021_007"},
+      {"id":8,"surahId":21,"startAyah":99,"endAyah":112,"audioFileName":"021_008"}
+    ]},
+    {"id":22,"nameArabic":"الحج","nameEnglish":"Al-Hajj","totalAyahs":78,"juzNumber":17,"sections":[
+      {"id":1,"surahId":22,"startAyah":1,"endAyah":13,"audioFileName":"022_001"},
+      {"id":2,"surahId":22,"startAyah":14,"endAyah":26,"audioFileName":"022_002"},
+      {"id":3,"surahId":22,"startAyah":27,"endAyah":39,"audioFileName":"022_003"},
+      {"id":4,"surahId":22,"startAyah":40,"endAyah":52,"audioFileName":"022_004"},
+      {"id":5,"surahId":22,"startAyah":53,"endAyah":65,"audioFileName":"022_005"},
+      {"id":6,"surahId":22,"startAyah":66,"endAyah":78,"audioFileName":"022_006"}
+    ]},
+    {"id":23,"nameArabic":"المؤمنون","nameEnglish":"Al-Muminun","totalAyahs":118,"juzNumber":18,"sections":[
+      {"id":1,"surahId":23,"startAyah":1,"endAyah":15,"audioFileName":"023_001"},
+      {"id":2,"surahId":23,"startAyah":16,"endAyah":30,"audioFileName":"023_002"},
+      {"id":3,"surahId":23,"startAyah":31,"endAyah":45,"audioFileName":"023_003"},
+      {"id":4,"surahId":23,"startAyah":46,"endAyah":60,"audioFileName":"023_004"},
+      {"id":5,"surahId":23,"startAyah":61,"endAyah":75,"audioFileName":"023_005"},
+      {"id":6,"surahId":23,"startAyah":76,"endAyah":90,"audioFileName":"023_006"},
+      {"id":7,"surahId":23,"startAyah":91,"endAyah":104,"audioFileName":"023_007"},
+      {"id":8,"surahId":23,"startAyah":105,"endAyah":118,"audioFileName":"023_008"}
+    ]},
+    {"id":24,"nameArabic":"النور","nameEnglish":"An-Nur","totalAyahs":64,"juzNumber":18,"sections":[
+      {"id":1,"surahId":24,"startAyah":1,"endAyah":13,"audioFileName":"024_001"},
+      {"id":2,"surahId":24,"startAyah":14,"endAyah":26,"audioFileName":"024_002"},
+      {"id":3,"surahId":24,"startAyah":27,"endAyah":39,"audioFileName":"024_003"},
+      {"id":4,"surahId":24,"startAyah":40,"endAyah":52,"audioFileName":"024_004"},
+      {"id":5,"surahId":24,"startAyah":53,"endAyah":64,"audioFileName":"024_005"}
+    ]},
+    {"id":25,"nameArabic":"الفرقان","nameEnglish":"Al-Furqan","totalAyahs":77,"juzNumber":18,"sections":[
+      {"id":1,"surahId":25,"startAyah":1,"endAyah":13,"audioFileName":"025_001"},
+      {"id":2,"surahId":25,"startAyah":14,"endAyah":26,"audioFileName":"025_002"},
+      {"id":3,"surahId":25,"startAyah":27,"endAyah":39,"audioFileName":"025_003"},
+      {"id":4,"surahId":25,"startAyah":40,"endAyah":52,"audioFileName":"025_004"},
+      {"id":5,"surahId":25,"startAyah":53,"endAyah":65,"audioFileName":"025_005"},
+      {"id":6,"surahId":25,"startAyah":66,"endAyah":77,"audioFileName":"025_006"}
+    ]},
+    {"id":26,"nameArabic":"الشعراء","nameEnglish":"Ash-Shuara","totalAyahs":227,"juzNumber":19,"sections":[
+      {"id":1,"surahId":26,"startAyah":1,"endAyah":19,"audioFileName":"026_001"},
+      {"id":2,"surahId":26,"startAyah":20,"endAyah":38,"audioFileName":"026_002"},
+      {"id":3,"surahId":26,"startAyah":39,"endAyah":57,"audioFileName":"026_003"},
+      {"id":4,"surahId":26,"startAyah":58,"endAyah":76,"audioFileName":"026_004"},
+      {"id":5,"surahId":26,"startAyah":77,"endAyah":95,"audioFileName":"026_005"},
+      {"id":6,"surahId":26,"startAyah":96,"endAyah":114,"audioFileName":"026_006"},
+      {"id":7,"surahId":26,"startAyah":115,"endAyah":133,"audioFileName":"026_007"},
+      {"id":8,"surahId":26,"startAyah":134,"endAyah":152,"audioFileName":"026_008"},
+      {"id":9,"surahId":26,"startAyah":153,"endAyah":171,"audioFileName":"026_009"},
+      {"id":10,"surahId":26,"startAyah":172,"endAyah":190,"audioFileName":"026_010"},
+      {"id":11,"surahId":26,"startAyah":191,"endAyah":209,"audioFileName":"026_011"},
+      {"id":12,"surahId":26,"startAyah":210,"endAyah":227,"audioFileName":"026_012"}
+    ]},
+    {"id":27,"nameArabic":"النمل","nameEnglish":"An-Naml","totalAyahs":93,"juzNumber":19,"sections":[
+      {"id":1,"surahId":27,"startAyah":1,"endAyah":14,"audioFileName":"027_001"},
+      {"id":2,"surahId":27,"startAyah":15,"endAyah":28,"audioFileName":"027_002"},
+      {"id":3,"surahId":27,"startAyah":29,"endAyah":41,"audioFileName":"027_003"},
+      {"id":4,"surahId":27,"startAyah":42,"endAyah":54,"audioFileName":"027_004"},
+      {"id":5,"surahId":27,"startAyah":55,"endAyah":67,"audioFileName":"027_005"},
+      {"id":6,"surahId":27,"startAyah":68,"endAyah":80,"audioFileName":"027_006"},
+      {"id":7,"surahId":27,"startAyah":81,"endAyah":93,"audioFileName":"027_007"}
+    ]},
+    {"id":28,"nameArabic":"القصص","nameEnglish":"Al-Qasas","totalAyahs":88,"juzNumber":20,"sections":[
+      {"id":1,"surahId":28,"startAyah":1,"endAyah":15,"audioFileName":"028_001"},
+      {"id":2,"surahId":28,"startAyah":16,"endAyah":30,"audioFileName":"028_002"},
+      {"id":3,"surahId":28,"startAyah":31,"endAyah":45,"audioFileName":"028_003"},
+      {"id":4,"surahId":28,"startAyah":46,"endAyah":60,"audioFileName":"028_004"},
+      {"id":5,"surahId":28,"startAyah":61,"endAyah":74,"audioFileName":"028_005"},
+      {"id":6,"surahId":28,"startAyah":75,"endAyah":88,"audioFileName":"028_006"}
+    ]},
+    {"id":29,"nameArabic":"العنكبوت","nameEnglish":"Al-Ankabut","totalAyahs":69,"juzNumber":20,"sections":[
+      {"id":1,"surahId":29,"startAyah":1,"endAyah":14,"audioFileName":"029_001"},
+      {"id":2,"surahId":29,"startAyah":15,"endAyah":28,"audioFileName":"029_002"},
+      {"id":3,"surahId":29,"startAyah":29,"endAyah":42,"audioFileName":"029_003"},
+      {"id":4,"surahId":29,"startAyah":43,"endAyah":56,"audioFileName":"029_004"},
+      {"id":5,"surahId":29,"startAyah":57,"endAyah":69,"audioFileName":"029_005"}
+    ]},
+    {"id":30,"nameArabic":"الروم","nameEnglish":"Ar-Rum","totalAyahs":60,"juzNumber":21,"sections":[
+      {"id":1,"surahId":30,"startAyah":1,"endAyah":15,"audioFileName":"030_001"},
+      {"id":2,"surahId":30,"startAyah":16,"endAyah":30,"audioFileName":"030_002"},
+      {"id":3,"surahId":30,"startAyah":31,"endAyah":45,"audioFileName":"030_003"},
+      {"id":4,"surahId":30,"startAyah":46,"endAyah":60,"audioFileName":"030_004"}
+    ]},
+    {"id":31,"nameArabic":"لقمان","nameEnglish":"Luqman","totalAyahs":34,"juzNumber":21,"sections":[
+      {"id":1,"surahId":31,"startAyah":1,"endAyah":12,"audioFileName":"031_001"},
+      {"id":2,"surahId":31,"startAyah":13,"endAyah":23,"audioFileName":"031_002"},
+      {"id":3,"surahId":31,"startAyah":24,"endAyah":34,"audioFileName":"031_003"}
+    ]},
+    {"id":32,"nameArabic":"السجدة","nameEnglish":"As-Sajdah","totalAyahs":30,"juzNumber":21,"sections":[
+      {"id":1,"surahId":32,"startAyah":1,"endAyah":15,"audioFileName":"032_001"},
+      {"id":2,"surahId":32,"startAyah":16,"endAyah":30,"audioFileName":"032_002"}
+    ]},
+    {"id":33,"nameArabic":"الأحزاب","nameEnglish":"Al-Ahzab","totalAyahs":73,"juzNumber":21,"sections":[
+      {"id":1,"surahId":33,"startAyah":1,"endAyah":15,"audioFileName":"033_001"},
+      {"id":2,"surahId":33,"startAyah":16,"endAyah":30,"audioFileName":"033_002"},
+      {"id":3,"surahId":33,"startAyah":31,"endAyah":45,"audioFileName":"033_003"},
+      {"id":4,"surahId":33,"startAyah":46,"endAyah":59,"audioFileName":"033_004"},
+      {"id":5,"surahId":33,"startAyah":60,"endAyah":73,"audioFileName":"033_005"}
+    ]},
+    {"id":34,"nameArabic":"سبأ","nameEnglish":"Saba","totalAyahs":54,"juzNumber":22,"sections":[
+      {"id":1,"surahId":34,"startAyah":1,"endAyah":14,"audioFileName":"034_001"},
+      {"id":2,"surahId":34,"startAyah":15,"endAyah":28,"audioFileName":"034_002"},
+      {"id":3,"surahId":34,"startAyah":29,"endAyah":41,"audioFileName":"034_003"},
+      {"id":4,"surahId":34,"startAyah":42,"endAyah":54,"audioFileName":"034_004"}
+    ]},
+    {"id":35,"nameArabic":"فاطر","nameEnglish":"Fatir","totalAyahs":45,"juzNumber":22,"sections":[
+      {"id":1,"surahId":35,"startAyah":1,"endAyah":15,"audioFileName":"035_001"},
+      {"id":2,"surahId":35,"startAyah":16,"endAyah":30,"audioFileName":"035_002"},
+      {"id":3,"surahId":35,"startAyah":31,"endAyah":45,"audioFileName":"035_003"}
+    ]},
+    {"id":36,"nameArabic":"يس","nameEnglish":"Ya-Sin","totalAyahs":83,"juzNumber":22,"sections":[
+      {"id":1,"surahId":36,"startAyah":1,"endAyah":14,"audioFileName":"036_001"},
+      {"id":2,"surahId":36,"startAyah":15,"endAyah":28,"audioFileName":"036_002"},
+      {"id":3,"surahId":36,"startAyah":29,"endAyah":42,"audioFileName":"036_003"},
+      {"id":4,"surahId":36,"startAyah":43,"endAyah":56,"audioFileName":"036_004"},
+      {"id":5,"surahId":36,"startAyah":57,"endAyah":70,"audioFileName":"036_005"},
+      {"id":6,"surahId":36,"startAyah":71,"endAyah":83,"audioFileName":"036_006"}
+    ]},
+    {"id":37,"nameArabic":"الصافات","nameEnglish":"As-Saffat","totalAyahs":182,"juzNumber":23,"sections":[
+      {"id":1,"surahId":37,"startAyah":1,"endAyah":19,"audioFileName":"037_001"},
+      {"id":2,"surahId":37,"startAyah":20,"endAyah":38,"audioFileName":"037_002"},
+      {"id":3,"surahId":37,"startAyah":39,"endAyah":56,"audioFileName":"037_003"},
+      {"id":4,"surahId":37,"startAyah":57,"endAyah":74,"audioFileName":"037_004"},
+      {"id":5,"surahId":37,"startAyah":75,"endAyah":92,"audioFileName":"037_005"},
+      {"id":6,"surahId":37,"startAyah":93,"endAyah":110,"audioFileName":"037_006"},
+      {"id":7,"surahId":37,"startAyah":111,"endAyah":128,"audioFileName":"037_007"},
+      {"id":8,"surahId":37,"startAyah":129,"endAyah":146,"audioFileName":"037_008"},
+      {"id":9,"surahId":37,"startAyah":147,"endAyah":164,"audioFileName":"037_009"},
+      {"id":10,"surahId":37,"startAyah":165,"endAyah":182,"audioFileName":"037_010"}
+    ]},
+    {"id":38,"nameArabic":"ص","nameEnglish":"Sad","totalAyahs":88,"juzNumber":23,"sections":[
+      {"id":1,"surahId":38,"startAyah":1,"endAyah":15,"audioFileName":"038_001"},
+      {"id":2,"surahId":38,"startAyah":16,"endAyah":30,"audioFileName":"038_002"},
+      {"id":3,"surahId":38,"startAyah":31,"endAyah":45,"audioFileName":"038_003"},
+      {"id":4,"surahId":38,"startAyah":46,"endAyah":60,"audioFileName":"038_004"},
+      {"id":5,"surahId":38,"startAyah":61,"endAyah":74,"audioFileName":"038_005"},
+      {"id":6,"surahId":38,"startAyah":75,"endAyah":88,"audioFileName":"038_006"}
+    ]},
+    {"id":39,"nameArabic":"الزمر","nameEnglish":"Az-Zumar","totalAyahs":75,"juzNumber":23,"sections":[
+      {"id":1,"surahId":39,"startAyah":1,"endAyah":15,"audioFileName":"039_001"},
+      {"id":2,"surahId":39,"startAyah":16,"endAyah":30,"audioFileName":"039_002"},
+      {"id":3,"surahId":39,"startAyah":31,"endAyah":45,"audioFileName":"039_003"},
+      {"id":4,"surahId":39,"startAyah":46,"endAyah":60,"audioFileName":"039_004"},
+      {"id":5,"surahId":39,"startAyah":61,"endAyah":75,"audioFileName":"039_005"}
+    ]},
+    {"id":40,"nameArabic":"غافر","nameEnglish":"Ghafir","totalAyahs":85,"juzNumber":24,"sections":[
+      {"id":1,"surahId":40,"startAyah":1,"endAyah":15,"audioFileName":"040_001"},
+      {"id":2,"surahId":40,"startAyah":16,"endAyah":29,"audioFileName":"040_002"},
+      {"id":3,"surahId":40,"startAyah":30,"endAyah":43,"audioFileName":"040_003"},
+      {"id":4,"surahId":40,"startAyah":44,"endAyah":57,"audioFileName":"040_004"},
+      {"id":5,"surahId":40,"startAyah":58,"endAyah":71,"audioFileName":"040_005"},
+      {"id":6,"surahId":40,"startAyah":72,"endAyah":85,"audioFileName":"040_006"}
+    ]},
+    {"id":41,"nameArabic":"فصلت","nameEnglish":"Fussilat","totalAyahs":54,"juzNumber":24,"sections":[
+      {"id":1,"surahId":41,"startAyah":1,"endAyah":14,"audioFileName":"041_001"},
+      {"id":2,"surahId":41,"startAyah":15,"endAyah":28,"audioFileName":"041_002"},
+      {"id":3,"surahId":41,"startAyah":29,"endAyah":41,"audioFileName":"041_003"},
+      {"id":4,"surahId":41,"startAyah":42,"endAyah":54,"audioFileName":"041_004"}
+    ]},
+    {"id":42,"nameArabic":"الشورى","nameEnglish":"Ash-Shura","totalAyahs":53,"juzNumber":25,"sections":[
+      {"id":1,"surahId":42,"startAyah":1,"endAyah":14,"audioFileName":"042_001"},
+      {"id":2,"surahId":42,"startAyah":15,"endAyah":27,"audioFileName":"042_002"},
+      {"id":3,"surahId":42,"startAyah":28,"endAyah":40,"audioFileName":"042_003"},
+      {"id":4,"surahId":42,"startAyah":41,"endAyah":53,"audioFileName":"042_004"}
+    ]},
+    {"id":43,"nameArabic":"الزخرف","nameEnglish":"Az-Zukhruf","totalAyahs":89,"juzNumber":25,"sections":[
+      {"id":1,"surahId":43,"startAyah":1,"endAyah":15,"audioFileName":"043_001"},
+      {"id":2,"surahId":43,"startAyah":16,"endAyah":30,"audioFileName":"043_002"},
+      {"id":3,"surahId":43,"startAyah":31,"endAyah":45,"audioFileName":"043_003"},
+      {"id":4,"surahId":43,"startAyah":46,"endAyah":60,"audioFileName":"043_004"},
+      {"id":5,"surahId":43,"startAyah":61,"endAyah":75,"audioFileName":"043_005"},
+      {"id":6,"surahId":43,"startAyah":76,"endAyah":89,"audioFileName":"043_006"}
+    ]},
+    {"id":44,"nameArabic":"الدخان","nameEnglish":"Ad-Dukhan","totalAyahs":59,"juzNumber":25,"sections":[
+      {"id":1,"surahId":44,"startAyah":1,"endAyah":15,"audioFileName":"044_001"},
+      {"id":2,"surahId":44,"startAyah":16,"endAyah":30,"audioFileName":"044_002"},
+      {"id":3,"surahId":44,"startAyah":31,"endAyah":45,"audioFileName":"044_003"},
+      {"id":4,"surahId":44,"startAyah":46,"endAyah":59,"audioFileName":"044_004"}
+    ]},
+    {"id":45,"nameArabic":"الجاثية","nameEnglish":"Al-Jathiyah","totalAyahs":37,"juzNumber":25,"sections":[
+      {"id":1,"surahId":45,"startAyah":1,"endAyah":13,"audioFileName":"045_001"},
+      {"id":2,"surahId":45,"startAyah":14,"endAyah":25,"audioFileName":"045_002"},
+      {"id":3,"surahId":45,"startAyah":26,"endAyah":37,"audioFileName":"045_003"}
+    ]},
+    {"id":46,"nameArabic":"الأحقاف","nameEnglish":"Al-Ahqaf","totalAyahs":35,"juzNumber":26,"sections":[
+      {"id":1,"surahId":46,"startAyah":1,"endAyah":12,"audioFileName":"046_001"},
+      {"id":2,"surahId":46,"startAyah":13,"endAyah":24,"audioFileName":"046_002"},
+      {"id":3,"surahId":46,"startAyah":25,"endAyah":35,"audioFileName":"046_003"}
+    ]},
+    {"id":47,"nameArabic":"محمد","nameEnglish":"Muhammad","totalAyahs":38,"juzNumber":26,"sections":[
+      {"id":1,"surahId":47,"startAyah":1,"endAyah":13,"audioFileName":"047_001"},
+      {"id":2,"surahId":47,"startAyah":14,"endAyah":26,"audioFileName":"047_002"},
+      {"id":3,"surahId":47,"startAyah":27,"endAyah":38,"audioFileName":"047_003"}
+    ]},
+    {"id":48,"nameArabic":"الفتح","nameEnglish":"Al-Fath","totalAyahs":29,"juzNumber":26,"sections":[
+      {"id":1,"surahId":48,"startAyah":1,"endAyah":15,"audioFileName":"048_001"},
+      {"id":2,"surahId":48,"startAyah":16,"endAyah":29,"audioFileName":"048_002"}
+    ]},
+    {"id":49,"nameArabic":"الحجرات","nameEnglish":"Al-Hujurat","totalAyahs":18,"juzNumber":26,"sections":[
+      {"id":1,"surahId":49,"startAyah":1,"endAyah":18,"audioFileName":"049_001"}
+    ]},
+    {"id":50,"nameArabic":"ق","nameEnglish":"Qaf","totalAyahs":45,"juzNumber":26,"sections":[
+      {"id":1,"surahId":50,"startAyah":1,"endAyah":15,"audioFileName":"050_001"},
+      {"id":2,"surahId":50,"startAyah":16,"endAyah":30,"audioFileName":"050_002"},
+      {"id":3,"surahId":50,"startAyah":31,"endAyah":45,"audioFileName":"050_003"}
+    ]},
+    {"id":51,"nameArabic":"الذاريات","nameEnglish":"Adh-Dhariyat","totalAyahs":60,"juzNumber":26,"sections":[
+      {"id":1,"surahId":51,"startAyah":1,"endAyah":15,"audioFileName":"051_001"},
+      {"id":2,"surahId":51,"startAyah":16,"endAyah":30,"audioFileName":"051_002"},
+      {"id":3,"surahId":51,"startAyah":31,"endAyah":45,"audioFileName":"051_003"},
+      {"id":4,"surahId":51,"startAyah":46,"endAyah":60,"audioFileName":"051_004"}
+    ]},
+    {"id":52,"nameArabic":"الطور","nameEnglish":"At-Tur","totalAyahs":49,"juzNumber":27,"sections":[
+      {"id":1,"surahId":52,"startAyah":1,"endAyah":13,"audioFileName":"052_001"},
+      {"id":2,"surahId":52,"startAyah":14,"endAyah":25,"audioFileName":"052_002"},
+      {"id":3,"surahId":52,"startAyah":26,"endAyah":37,"audioFileName":"052_003"},
+      {"id":4,"surahId":52,"startAyah":38,"endAyah":49,"audioFileName":"052_004"}
+    ]},
+    {"id":53,"nameArabic":"النجم","nameEnglish":"An-Najm","totalAyahs":62,"juzNumber":27,"sections":[
+      {"id":1,"surahId":53,"startAyah":1,"endAyah":13,"audioFileName":"053_001"},
+      {"id":2,"surahId":53,"startAyah":14,"endAyah":26,"audioFileName":"053_002"},
+      {"id":3,"surahId":53,"startAyah":27,"endAyah":38,"audioFileName":"053_003"},
+      {"id":4,"surahId":53,"startAyah":39,"endAyah":50,"audioFileName":"053_004"},
+      {"id":5,"surahId":53,"startAyah":51,"endAyah":62,"audioFileName":"053_005"}
+    ]},
+    {"id":54,"nameArabic":"القمر","nameEnglish":"Al-Qamar","totalAyahs":55,"juzNumber":27,"sections":[
+      {"id":1,"surahId":54,"startAyah":1,"endAyah":14,"audioFileName":"054_001"},
+      {"id":2,"surahId":54,"startAyah":15,"endAyah":28,"audioFileName":"054_002"},
+      {"id":3,"surahId":54,"startAyah":29,"endAyah":42,"audioFileName":"054_003"},
+      {"id":4,"surahId":54,"startAyah":43,"endAyah":55,"audioFileName":"054_004"}
+    ]},
+    {"id":55,"nameArabic":"الرحمن","nameEnglish":"Ar-Rahman","totalAyahs":78,"juzNumber":27,"sections":[
+      {"id":1,"surahId":55,"startAyah":1,"endAyah":13,"audioFileName":"055_001"},
+      {"id":2,"surahId":55,"startAyah":14,"endAyah":26,"audioFileName":"055_002"},
+      {"id":3,"surahId":55,"startAyah":27,"endAyah":39,"audioFileName":"055_003"},
+      {"id":4,"surahId":55,"startAyah":40,"endAyah":52,"audioFileName":"055_004"},
+      {"id":5,"surahId":55,"startAyah":53,"endAyah":65,"audioFileName":"055_005"},
+      {"id":6,"surahId":55,"startAyah":66,"endAyah":78,"audioFileName":"055_006"}
+    ]},
+    {"id":56,"nameArabic":"الواقعة","nameEnglish":"Al-Waqiah","totalAyahs":96,"juzNumber":27,"sections":[
+      {"id":1,"surahId":56,"startAyah":1,"endAyah":14,"audioFileName":"056_001"},
+      {"id":2,"surahId":56,"startAyah":15,"endAyah":28,"audioFileName":"056_002"},
+      {"id":3,"surahId":56,"startAyah":29,"endAyah":42,"audioFileName":"056_003"},
+      {"id":4,"surahId":56,"startAyah":43,"endAyah":56,"audioFileName":"056_004"},
+      {"id":5,"surahId":56,"startAyah":57,"endAyah":70,"audioFileName":"056_005"},
+      {"id":6,"surahId":56,"startAyah":71,"endAyah":83,"audioFileName":"056_006"},
+      {"id":7,"surahId":56,"startAyah":84,"endAyah":96,"audioFileName":"056_007"}
+    ]},
+    {"id":57,"nameArabic":"الحديد","nameEnglish":"Al-Hadid","totalAyahs":29,"juzNumber":27,"sections":[
+      {"id":1,"surahId":57,"startAyah":1,"endAyah":15,"audioFileName":"057_001"},
+      {"id":2,"surahId":57,"startAyah":16,"endAyah":29,"audioFileName":"057_002"}
+    ]},
+    {"id":58,"nameArabic":"المجادلة","nameEnglish":"Al-Mujadila","totalAyahs":22,"juzNumber":28,"sections":[
+      {"id":1,"surahId":58,"startAyah":1,"endAyah":11,"audioFileName":"058_001"},
+      {"id":2,"surahId":58,"startAyah":12,"endAyah":22,"audioFileName":"058_002"}
+    ]},
+    {"id":59,"nameArabic":"الحشر","nameEnglish":"Al-Hashr","totalAyahs":24,"juzNumber":28,"sections":[
+      {"id":1,"surahId":59,"startAyah":1,"endAyah":12,"audioFileName":"059_001"},
+      {"id":2,"surahId":59,"startAyah":13,"endAyah":24,"audioFileName":"059_002"}
+    ]},
+    {"id":60,"nameArabic":"الممتحنة","nameEnglish":"Al-Mumtahanah","totalAyahs":13,"juzNumber":28,"sections":[
+      {"id":1,"surahId":60,"startAyah":1,"endAyah":13,"audioFileName":"060_001"}
+    ]},
+    {"id":61,"nameArabic":"الصف","nameEnglish":"As-Saff","totalAyahs":14,"juzNumber":28,"sections":[
+      {"id":1,"surahId":61,"startAyah":1,"endAyah":14,"audioFileName":"061_001"}
+    ]},
+    {"id":62,"nameArabic":"الجمعة","nameEnglish":"Al-Jumuah","totalAyahs":11,"juzNumber":28,"sections":[
+      {"id":1,"surahId":62,"startAyah":1,"endAyah":11,"audioFileName":"062_001"}
+    ]},
+    {"id":63,"nameArabic":"المنافقون","nameEnglish":"Al-Munafiqun","totalAyahs":11,"juzNumber":28,"sections":[
+      {"id":1,"surahId":63,"startAyah":1,"endAyah":11,"audioFileName":"063_001"}
+    ]},
+    {"id":64,"nameArabic":"التغابن","nameEnglish":"At-Taghabun","totalAyahs":18,"juzNumber":28,"sections":[
+      {"id":1,"surahId":64,"startAyah":1,"endAyah":18,"audioFileName":"064_001"}
+    ]},
+    {"id":65,"nameArabic":"الطلاق","nameEnglish":"At-Talaq","totalAyahs":12,"juzNumber":28,"sections":[
+      {"id":1,"surahId":65,"startAyah":1,"endAyah":12,"audioFileName":"065_001"}
+    ]},
+    {"id":66,"nameArabic":"التحريم","nameEnglish":"At-Tahrim","totalAyahs":12,"juzNumber":28,"sections":[
+      {"id":1,"surahId":66,"startAyah":1,"endAyah":12,"audioFileName":"066_001"}
+    ]},
+    {"id":67,"nameArabic":"الملك","nameEnglish":"Al-Mulk","totalAyahs":30,"juzNumber":29,"sections":[
+      {"id":1,"surahId":67,"startAyah":1,"endAyah":15,"audioFileName":"067_001"},
+      {"id":2,"surahId":67,"startAyah":16,"endAyah":30,"audioFileName":"067_002"}
+    ]},
+    {"id":68,"nameArabic":"القلم","nameEnglish":"Al-Qalam","totalAyahs":52,"juzNumber":29,"sections":[
+      {"id":1,"surahId":68,"startAyah":1,"endAyah":13,"audioFileName":"068_001"},
+      {"id":2,"surahId":68,"startAyah":14,"endAyah":26,"audioFileName":"068_002"},
+      {"id":3,"surahId":68,"startAyah":27,"endAyah":39,"audioFileName":"068_003"},
+      {"id":4,"surahId":68,"startAyah":40,"endAyah":52,"audioFileName":"068_004"}
+    ]},
+    {"id":69,"nameArabic":"الحاقة","nameEnglish":"Al-Haqqah","totalAyahs":52,"juzNumber":29,"sections":[
+      {"id":1,"surahId":69,"startAyah":1,"endAyah":13,"audioFileName":"069_001"},
+      {"id":2,"surahId":69,"startAyah":14,"endAyah":26,"audioFileName":"069_002"},
+      {"id":3,"surahId":69,"startAyah":27,"endAyah":39,"audioFileName":"069_003"},
+      {"id":4,"surahId":69,"startAyah":40,"endAyah":52,"audioFileName":"069_004"}
+    ]},
+    {"id":70,"nameArabic":"المعارج","nameEnglish":"Al-Maarij","totalAyahs":44,"juzNumber":29,"sections":[
+      {"id":1,"surahId":70,"startAyah":1,"endAyah":15,"audioFileName":"070_001"},
+      {"id":2,"surahId":70,"startAyah":16,"endAyah":30,"audioFileName":"070_002"},
+      {"id":3,"surahId":70,"startAyah":31,"endAyah":44,"audioFileName":"070_003"}
+    ]},
+    {"id":71,"nameArabic":"نوح","nameEnglish":"Nuh","totalAyahs":28,"juzNumber":29,"sections":[
+      {"id":1,"surahId":71,"startAyah":1,"endAyah":14,"audioFileName":"071_001"},
+      {"id":2,"surahId":71,"startAyah":15,"endAyah":28,"audioFileName":"071_002"}
+    ]},
+    {"id":72,"nameArabic":"الجن","nameEnglish":"Al-Jinn","totalAyahs":28,"juzNumber":29,"sections":[
+      {"id":1,"surahId":72,"startAyah":1,"endAyah":14,"audioFileName":"072_001"},
+      {"id":2,"surahId":72,"startAyah":15,"endAyah":28,"audioFileName":"072_002"}
+    ]},
+    {"id":73,"nameArabic":"المزمل","nameEnglish":"Al-Muzzammil","totalAyahs":20,"juzNumber":29,"sections":[
+      {"id":1,"surahId":73,"startAyah":1,"endAyah":20,"audioFileName":"073_001"}
+    ]},
+    {"id":74,"nameArabic":"المدثر","nameEnglish":"Al-Muddaththir","totalAyahs":56,"juzNumber":29,"sections":[
+      {"id":1,"surahId":74,"startAyah":1,"endAyah":14,"audioFileName":"074_001"},
+      {"id":2,"surahId":74,"startAyah":15,"endAyah":28,"audioFileName":"074_002"},
+      {"id":3,"surahId":74,"startAyah":29,"endAyah":42,"audioFileName":"074_003"},
+      {"id":4,"surahId":74,"startAyah":43,"endAyah":56,"audioFileName":"074_004"}
+    ]},
+    {"id":75,"nameArabic":"القيامة","nameEnglish":"Al-Qiyamah","totalAyahs":40,"juzNumber":29,"sections":[
+      {"id":1,"surahId":75,"startAyah":1,"endAyah":14,"audioFileName":"075_001"},
+      {"id":2,"surahId":75,"startAyah":15,"endAyah":27,"audioFileName":"075_002"},
+      {"id":3,"surahId":75,"startAyah":28,"endAyah":40,"audioFileName":"075_003"}
+    ]},
+    {"id":76,"nameArabic":"الإنسان","nameEnglish":"Al-Insan","totalAyahs":31,"juzNumber":29,"sections":[
+      {"id":1,"surahId":76,"startAyah":1,"endAyah":11,"audioFileName":"076_001"},
+      {"id":2,"surahId":76,"startAyah":12,"endAyah":21,"audioFileName":"076_002"},
+      {"id":3,"surahId":76,"startAyah":22,"endAyah":31,"audioFileName":"076_003"}
+    ]},
+    {"id":77,"nameArabic":"المرسلات","nameEnglish":"Al-Mursalat","totalAyahs":50,"juzNumber":29,"sections":[
+      {"id":1,"surahId":77,"startAyah":1,"endAyah":13,"audioFileName":"077_001"},
+      {"id":2,"surahId":77,"startAyah":14,"endAyah":26,"audioFileName":"077_002"},
+      {"id":3,"surahId":77,"startAyah":27,"endAyah":38,"audioFileName":"077_003"},
+      {"id":4,"surahId":77,"startAyah":39,"endAyah":50,"audioFileName":"077_004"}
+    ]},
+    {"id":78,"nameArabic":"النبأ","nameEnglish":"An-Naba","totalAyahs":40,"juzNumber":30,"sections":[
+      {"id":1,"surahId":78,"startAyah":1,"endAyah":10,"audioFileName":"078_001"},
+      {"id":2,"surahId":78,"startAyah":11,"endAyah":20,"audioFileName":"078_002"},
+      {"id":3,"surahId":78,"startAyah":21,"endAyah":30,"audioFileName":"078_003"},
+      {"id":4,"surahId":78,"startAyah":31,"endAyah":40,"audioFileName":"078_004"}
+    ]},
+    {"id":79,"nameArabic":"النازعات","nameEnglish":"An-Naziat","totalAyahs":46,"juzNumber":30,"sections":[
+      {"id":1,"surahId":79,"startAyah":1,"endAyah":14,"audioFileName":"079_001"},
+      {"id":2,"surahId":79,"startAyah":15,"endAyah":26,"audioFileName":"079_002"},
+      {"id":3,"surahId":79,"startAyah":27,"endAyah":36,"audioFileName":"079_003"},
+      {"id":4,"surahId":79,"startAyah":37,"endAyah":46,"audioFileName":"079_004"}
+    ]},
+    {"id":80,"nameArabic":"عبس","nameEnglish":"Abasa","totalAyahs":42,"juzNumber":30,"sections":[
+      {"id":1,"surahId":80,"startAyah":1,"endAyah":16,"audioFileName":"080_001"},
+      {"id":2,"surahId":80,"startAyah":17,"endAyah":32,"audioFileName":"080_002"},
+      {"id":3,"surahId":80,"startAyah":33,"endAyah":42,"audioFileName":"080_003"}
+    ]},
+    {"id":81,"nameArabic":"التكوير","nameEnglish":"At-Takwir","totalAyahs":29,"juzNumber":30,"sections":[
+      {"id":1,"surahId":81,"startAyah":1,"endAyah":14,"audioFileName":"081_001"},
+      {"id":2,"surahId":81,"startAyah":15,"endAyah":29,"audioFileName":"081_002"}
+    ]},
+    {"id":82,"nameArabic":"الانفطار","nameEnglish":"Al-Infitar","totalAyahs":19,"juzNumber":30,"sections":[
+      {"id":1,"surahId":82,"startAyah":1,"endAyah":10,"audioFileName":"082_001"},
+      {"id":2,"surahId":82,"startAyah":11,"endAyah":19,"audioFileName":"082_002"}
+    ]},
+    {"id":83,"nameArabic":"المطففين","nameEnglish":"Al-Mutaffifin","totalAyahs":36,"juzNumber":30,"sections":[
+      {"id":1,"surahId":83,"startAyah":1,"endAyah":12,"audioFileName":"083_001"},
+      {"id":2,"surahId":83,"startAyah":13,"endAyah":24,"audioFileName":"083_002"},
+      {"id":3,"surahId":83,"startAyah":25,"endAyah":36,"audioFileName":"083_003"}
+    ]},
+    {"id":84,"nameArabic":"الانشقاق","nameEnglish":"Al-Inshiqaq","totalAyahs":25,"juzNumber":30,"sections":[
+      {"id":1,"surahId":84,"startAyah":1,"endAyah":13,"audioFileName":"084_001"},
+      {"id":2,"surahId":84,"startAyah":14,"endAyah":25,"audioFileName":"084_002"}
+    ]},
+    {"id":85,"nameArabic":"البروج","nameEnglish":"Al-Buruj","totalAyahs":22,"juzNumber":30,"sections":[
+      {"id":1,"surahId":85,"startAyah":1,"endAyah":11,"audioFileName":"085_001"},
+      {"id":2,"surahId":85,"startAyah":12,"endAyah":22,"audioFileName":"085_002"}
+    ]},
+    {"id":86,"nameArabic":"الطارق","nameEnglish":"At-Tariq","totalAyahs":17,"juzNumber":30,"sections":[
+      {"id":1,"surahId":86,"startAyah":1,"endAyah":17,"audioFileName":"086_001"}
+    ]},
+    {"id":87,"nameArabic":"الأعلى","nameEnglish":"Al-Ala","totalAyahs":19,"juzNumber":30,"sections":[
+      {"id":1,"surahId":87,"startAyah":1,"endAyah":19,"audioFileName":"087_001"}
+    ]},
+    {"id":88,"nameArabic":"الغاشية","nameEnglish":"Al-Ghashiyah","totalAyahs":26,"juzNumber":30,"sections":[
+      {"id":1,"surahId":88,"startAyah":1,"endAyah":13,"audioFileName":"088_001"},
+      {"id":2,"surahId":88,"startAyah":14,"endAyah":26,"audioFileName":"088_002"}
+    ]},
+    {"id":89,"nameArabic":"الفجر","nameEnglish":"Al-Fajr","totalAyahs":30,"juzNumber":30,"sections":[
+      {"id":1,"surahId":89,"startAyah":1,"endAyah":14,"audioFileName":"089_001"},
+      {"id":2,"surahId":89,"startAyah":15,"endAyah":30,"audioFileName":"089_002"}
+    ]},
+    {"id":90,"nameArabic":"البلد","nameEnglish":"Al-Balad","totalAyahs":20,"juzNumber":30,"sections":[
+      {"id":1,"surahId":90,"startAyah":1,"endAyah":20,"audioFileName":"090_001"}
+    ]},
+    {"id":91,"nameArabic":"الشمس","nameEnglish":"Ash-Shams","totalAyahs":15,"juzNumber":30,"sections":[
+      {"id":1,"surahId":91,"startAyah":1,"endAyah":15,"audioFileName":"091_001"}
+    ]},
+    {"id":92,"nameArabic":"الليل","nameEnglish":"Al-Lail","totalAyahs":21,"juzNumber":30,"sections":[
+      {"id":1,"surahId":92,"startAyah":1,"endAyah":21,"audioFileName":"092_001"}
+    ]},
+    {"id":93,"nameArabic":"الضحى","nameEnglish":"Ad-Duha","totalAyahs":11,"juzNumber":30,"sections":[
+      {"id":1,"surahId":93,"startAyah":1,"endAyah":11,"audioFileName":"093_001"}
+    ]},
+    {"id":94,"nameArabic":"الشرح","nameEnglish":"Ash-Sharh","totalAyahs":8,"juzNumber":30,"sections":[
+      {"id":1,"surahId":94,"startAyah":1,"endAyah":8,"audioFileName":"094_001"}
+    ]},
+    {"id":95,"nameArabic":"التين","nameEnglish":"At-Tin","totalAyahs":8,"juzNumber":30,"sections":[
+      {"id":1,"surahId":95,"startAyah":1,"endAyah":8,"audioFileName":"095_001"}
+    ]},
+    {"id":96,"nameArabic":"العلق","nameEnglish":"Al-Alaq","totalAyahs":19,"juzNumber":30,"sections":[
+      {"id":1,"surahId":96,"startAyah":1,"endAyah":19,"audioFileName":"096_001"}
+    ]},
+    {"id":97,"nameArabic":"القدر","nameEnglish":"Al-Qadr","totalAyahs":5,"juzNumber":30,"sections":[
+      {"id":1,"surahId":97,"startAyah":1,"endAyah":5,"audioFileName":"s097_001"}
+    ]},
+    {"id":98,"nameArabic":"البينة","nameEnglish":"Al-Bayyinah","totalAyahs":8,"juzNumber":30,"sections":[
+      {"id":1,"surahId":98,"startAyah":1,"endAyah":4,"audioFileName":"s098_001"},
+      {"id":2,"surahId":98,"startAyah":5,"endAyah":8,"audioFileName":"s098_002"}
+    ]},
+    {"id":99,"nameArabic":"الزلزلة","nameEnglish":"Az-Zalzalah","totalAyahs":8,"juzNumber":30,"sections":[
+      {"id":1,"surahId":99,"startAyah":1,"endAyah":8,"audioFileName":"s099_001"}
+    ]},
+    {"id":100,"nameArabic":"العاديات","nameEnglish":"Al-Adiyat","totalAyahs":11,"juzNumber":30,"sections":[
+      {"id":1,"surahId":100,"startAyah":1,"endAyah":11,"audioFileName":"s100_001"}
+    ]},
+    {"id":101,"nameArabic":"القارعة","nameEnglish":"Al-Qariah","totalAyahs":11,"juzNumber":30,"sections":[
+      {"id":1,"surahId":101,"startAyah":1,"endAyah":11,"audioFileName":"s101_001"}
+    ]},
+    {"id":102,"nameArabic":"التكاثر","nameEnglish":"At-Takathur","totalAyahs":8,"juzNumber":30,"sections":[
+      {"id":1,"surahId":102,"startAyah":1,"endAyah":8,"audioFileName":"s102_001"}
+    ]},
+    {"id":103,"nameArabic":"العصر","nameEnglish":"Al-Asr","totalAyahs":3,"juzNumber":30,"sections":[
+      {"id":1,"surahId":103,"startAyah":1,"endAyah":3,"audioFileName":"s103_001"}
+    ]},
+    {"id":104,"nameArabic":"الهمزة","nameEnglish":"Al-Humazah","totalAyahs":9,"juzNumber":30,"sections":[
+      {"id":1,"surahId":104,"startAyah":1,"endAyah":9,"audioFileName":"s104_001"}
+    ]},
+    {"id":105,"nameArabic":"الفيل","nameEnglish":"Al-Fil","totalAyahs":5,"juzNumber":30,"sections":[
+      {"id":1,"surahId":105,"startAyah":1,"endAyah":5,"audioFileName":"s105_001"}
+    ]},
+    {"id":106,"nameArabic":"قريش","nameEnglish":"Quraysh","totalAyahs":4,"juzNumber":30,"sections":[
+      {"id":1,"surahId":106,"startAyah":1,"endAyah":4,"audioFileName":"106_001"}
+    ]},
+    {"id":107,"nameArabic":"الماعون","nameEnglish":"Al-Maun","totalAyahs":7,"juzNumber":30,"sections":[
+      {"id":1,"surahId":107,"startAyah":1,"endAyah":7,"audioFileName":"107_001"}
+    ]},
+    {"id":108,"nameArabic":"الكوثر","nameEnglish":"Al-Kawthar","totalAyahs":3,"juzNumber":30,"sections":[
+      {"id":1,"surahId":108,"startAyah":1,"endAyah":3,"audioFileName":"s108_001"}
+    ]},
+    {"id":109,"nameArabic":"الكافرون","nameEnglish":"Al-Kafirun","totalAyahs":6,"juzNumber":30,"sections":[
+      {"id":1,"surahId":109,"startAyah":1,"endAyah":6,"audioFileName":"s109_001"}
+    ]},
+    {"id":110,"nameArabic":"النصر","nameEnglish":"An-Nasr","totalAyahs":3,"juzNumber":30,"sections":[
+      {"id":1,"surahId":110,"startAyah":1,"endAyah":3,"audioFileName":"s110_001"}
+    ]},
+    {"id":111,"nameArabic":"المسد","nameEnglish":"Al-Masad","totalAyahs":5,"juzNumber":30,"sections":[
+      {"id":1,"surahId":111,"startAyah":1,"endAyah":5,"audioFileName":"s111_001"}
+    ]},
+    {"id":112,"nameArabic":"الاخلاص","nameEnglish":"Al-Ikhlas","totalAyahs":4,"juzNumber":30,"sections":[
+      {"id":1,"surahId":112,"startAyah":1,"endAyah":4,"audioFileName":"s112_001"}
+    ]},
+    {"id":113,"nameArabic":"الفلق","nameEnglish":"Al-Falaq","totalAyahs":5,"juzNumber":30,"sections":[
+      {"id":1,"surahId":113,"startAyah":1,"endAyah":5,"audioFileName":"s113_001"}
+    ]},
+    {"id":114,"nameArabic":"الناس","nameEnglish":"An-Nas","totalAyahs":6,"juzNumber":30,"sections":[
+      {"id":1,"surahId":114,"startAyah":1,"endAyah":6,"audioFileName":"s114_001"}
+    ]}
   ]
 }

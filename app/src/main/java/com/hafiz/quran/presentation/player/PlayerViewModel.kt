@@ -17,6 +17,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 
@@ -63,7 +64,7 @@ class PlayerViewModel(
 
     init {
         // Observe player state changes
-        viewModelScope.launch {
+        viewModelScope.launch(Dispatchers.Main) {
             playerManager.playerState.collect { playerState ->
                 _state.value = _state.value.copy(playerState = playerState)
                 if (playerState.currentSurahId > 0) {
@@ -73,7 +74,7 @@ class PlayerViewModel(
         }
 
         // Lightweight position ticker — only runs while playing
-        positionJob = viewModelScope.launch {
+        positionJob = viewModelScope.launch(Dispatchers.Main) {
             while (isActive) {
                 delay(1000)
                 if (_state.value.playerState.isPlaying) {
@@ -81,6 +82,29 @@ class PlayerViewModel(
                         currentPosition = playerManager.getCurrentPosition(),
                         duration = playerManager.getDuration()
                     )
+                }
+            }
+        }
+    }
+
+    /** Called from the composable when navigated with explicit surahId/sectionId */
+    fun loadAndPlay(surahId: Int, sectionId: Int) {
+        if (surahId <= 0) return
+        viewModelScope.launch(Dispatchers.Main) {
+            val surah = getSurahById(surahId)
+            if (surah != null) {
+                val sections = getSectionsForSurah(surahId)
+                val section = sections.find { it.id == sectionId } ?: sections.firstOrNull()
+                if (section != null) {
+                    playerManager.play(
+                        surahId = surahId,
+                        sectionId = section.id,
+                        audioFileName = section.audioFileName,
+                        repeat = _state.value.playerState.repeatCount,
+                        surahName = surah.nameArabic,
+                        sectionInfo = "Ayahs ${section.startAyah} - ${section.endAyah}"
+                    )
+                    setLastPlayed(surahId, section.id)
                 }
             }
         }
@@ -115,7 +139,7 @@ class PlayerViewModel(
 
         // Cancel previous status observation and start new one
         statusJob?.cancel()
-        statusJob = viewModelScope.launch {
+        statusJob = viewModelScope.launch(Dispatchers.IO) {
             observeStatuses.observe(surahId, sectionId).collect { status ->
                 _state.value = _state.value.copy(
                     isMemorized = status == MemorizationStatus.MEMORIZED
@@ -133,9 +157,11 @@ class PlayerViewModel(
                 surahId = currentState.surah?.id ?: return,
                 sectionId = nextSection.id,
                 audioFileName = nextSection.audioFileName,
-                repeat = currentState.playerState.repeatCount
+                repeat = currentState.playerState.repeatCount,
+                surahName = currentState.surah.nameArabic,
+                sectionInfo = "Ayahs ${nextSection.startAyah} - ${nextSection.endAyah}"
             )
-            viewModelScope.launch {
+            viewModelScope.launch(Dispatchers.IO) {
                 setLastPlayed(currentState.surah.id, nextSection.id)
             }
         }
@@ -150,9 +176,11 @@ class PlayerViewModel(
                 surahId = currentState.surah?.id ?: return,
                 sectionId = prevSection.id,
                 audioFileName = prevSection.audioFileName,
-                repeat = currentState.playerState.repeatCount
+                repeat = currentState.playerState.repeatCount,
+                surahName = currentState.surah.nameArabic,
+                sectionInfo = "Ayahs ${prevSection.startAyah} - ${prevSection.endAyah}"
             )
-            viewModelScope.launch {
+            viewModelScope.launch(Dispatchers.IO) {
                 setLastPlayed(currentState.surah.id, prevSection.id)
             }
         }
@@ -167,7 +195,7 @@ class PlayerViewModel(
         } else {
             MemorizationStatus.MEMORIZED
         }
-        viewModelScope.launch {
+        viewModelScope.launch(Dispatchers.IO) {
             setStatus(surahId, sectionId, newStatus)
         }
     }

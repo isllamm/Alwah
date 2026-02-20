@@ -28,7 +28,8 @@
         <service
             android:name=".data.player.AudioPlayerService"
             android:foregroundServiceType="mediaPlayback"
-            android:exported="false">
+            android:exported="false"
+            android:stopWithTask="false">
             <intent-filter>
                 <action android:name="androidx.media3.session.MediaSessionService" />
             </intent-filter>

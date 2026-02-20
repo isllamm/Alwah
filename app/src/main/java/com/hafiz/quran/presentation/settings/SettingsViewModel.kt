@@ -9,12 +9,13 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 
 // --- State ---
 data class SettingsState(
     val themeMode: String = "system",
-    val language: String = "en",
+    val language: String = "ar",
     val autoPlayNext: Boolean = true,
     val defaultRepeat: Int = 3
 )
@@ -36,7 +37,7 @@ class SettingsViewModel(
     val state: StateFlow<SettingsState> = _state.asStateFlow()
 
     init {
-        viewModelScope.launch {
+        viewModelScope.launch(Dispatchers.IO) {
             combine(
                 progressDataStore.themeMode,
                 progressDataStore.language,
@@ -63,21 +64,21 @@ class SettingsViewModel(
     }
 
     private fun setThemeMode(mode: String) {
-        viewModelScope.launch { progressDataStore.setThemeMode(mode) }
+        viewModelScope.launch(Dispatchers.IO) { progressDataStore.setThemeMode(mode) }
     }
 
     private fun setLanguage(lang: String) {
-        viewModelScope.launch { progressDataStore.setLanguage(lang) }
+        viewModelScope.launch(Dispatchers.IO) { progressDataStore.setLanguage(lang) }
         // Apply locale immediately via AppCompatDelegate
         val localeList = LocaleListCompat.forLanguageTags(lang)
         AppCompatDelegate.setApplicationLocales(localeList)
     }
 
     private fun setAutoPlayNext(value: Boolean) {
-        viewModelScope.launch { progressDataStore.setAutoPlayNext(value) }
+        viewModelScope.launch(Dispatchers.IO) { progressDataStore.setAutoPlayNext(value) }
     }
 
     private fun setDefaultRepeat(count: Int) {
-        viewModelScope.launch { progressDataStore.setDefaultRepeat(count) }
+        viewModelScope.launch(Dispatchers.IO) { progressDataStore.setDefaultRepeat(count) }
     }
 }

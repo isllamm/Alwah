@@ -38,11 +38,19 @@
     <string name="auto_play_next">تشغيل تلقائي للقسم التالي</string>
     <string name="default_repeat">عدد التكرار الافتراضي</string>
     <string name="sections">%1$d أقسام</string>
-    <string name="of_surahs">من %1$d سورة</string>
+    <string name="of_surahs">%1$d سور</string>
+    <string name="juz_number">الجزء %1$d</string>
+    <string name="coming_soon">قريبًا</string>
+    <string name="quran_memorization">حفظ القرآن الكريم</string>
     <string name="playback">التشغيل</string>
+    <string name="now_playing">يعمل الآن</string>
     <string name="theme">المظهر</string>
     <string name="light">فاتح</string>
     <string name="dark">داكن</string>
     <string name="system">حسب النظام</string>
     <string name="off">إيقاف</string>
+    <string name="quick_access">وصول سريع</string>
+    <string name="recent_activity">النشاط الأخير</string>
+    <string name="memorized_of_total">%1$d من %2$d سورة تم حفظها</string>
+    <string name="start_memorizing_desc">تصفح القرآن وابدأ رحلة الحفظ</string>
 </resources>

@@ -1,12 +1,11 @@
 package com.hafiz.quran.data.player
 
-import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
-import android.content.ServiceConnection
-import android.os.IBinder
+import android.os.Build
 import androidx.annotation.OptIn
 import androidx.media3.common.MediaItem
+import androidx.media3.common.MediaMetadata
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.RawResourceDataSource
@@ -59,11 +58,26 @@ class AudioPlayerManager(private val context: Context) {
         }
     }
 
+    /**
+     * Start the MediaSessionService so that a media notification appears
+     * with play/pause/skip controls when the app is in the background.
+     */
     private fun ensureServiceStarted() {
+        val player = exoPlayer ?: return
+        // Share the player instance with the service via companion object
+        AudioPlayerService.sharedPlayer = player
+        val intent = Intent(context, AudioPlayerService::class.java)
         if (!serviceStarted) {
-            val intent = Intent(context, AudioPlayerService::class.java)
-            context.startService(intent)
+            // First time: start the foreground service
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                context.startForegroundService(intent)
+            } else {
+                context.startService(intent)
+            }
             serviceStarted = true
+        } else {
+            // Subsequent plays: re-send start command so service picks up new player/session
+            context.startService(intent)
         }
     }
 
@@ -85,7 +99,15 @@ class AudioPlayerManager(private val context: Context) {
     }
 
     @OptIn(UnstableApi::class)
-    fun play(surahId: Int, sectionId: Int, audioFileName: String, repeat: Int = 0, onComplete: (() -> Unit)? = null) {
+    fun play(
+        surahId: Int,
+        sectionId: Int,
+        audioFileName: String,
+        repeat: Int = 0,
+        surahName: String? = null,
+        sectionInfo: String? = null,
+        onComplete: (() -> Unit)? = null
+    ) {
         val player = getOrCreatePlayer()
         repeatTotal = repeat
         currentRepeatCount = 0
@@ -96,7 +118,20 @@ class AudioPlayerManager(private val context: Context) {
 
         if (resId != 0) {
             val uri = RawResourceDataSource.buildRawResourceUri(resId)
-            player.setMediaItem(MediaItem.fromUri(uri))
+
+            // Build MediaItem with metadata so the notification shows surah info
+            val metadata = MediaMetadata.Builder()
+                .setTitle(surahName ?: "Quran")
+                .setArtist(sectionInfo ?: "Hafiz Quran")
+                .setDisplayTitle(surahName ?: "Quran")
+                .build()
+
+            val mediaItem = MediaItem.Builder()
+                .setUri(uri)
+                .setMediaMetadata(metadata)
+                .build()
+
+            player.setMediaItem(mediaItem)
         } else {
             _playerState.value = _playerState.value.copy(
                 error = "Audio file not found: $audioFileName",
@@ -107,6 +142,8 @@ class AudioPlayerManager(private val context: Context) {
 
         player.prepare()
         player.play()
+
+        // Start service AFTER playback begins so Media3 can promote to foreground
         ensureServiceStarted()
 
         _playerState.value = _playerState.value.copy(
@@ -114,7 +151,8 @@ class AudioPlayerManager(private val context: Context) {
             currentSectionId = sectionId,
             repeatCount = repeat,
             currentRepeat = 0,
-            isPlaying = true
+            isPlaying = true,
+            error = null
         )
     }
 

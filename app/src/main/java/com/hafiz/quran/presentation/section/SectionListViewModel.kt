@@ -14,6 +14,7 @@ import com.hafiz.quran.domain.usecase.SetMemorizationStatusUseCase
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 
 // --- State ---
@@ -60,7 +61,7 @@ class SectionListViewModel(
 
         _state.value = SectionListState(surah = surah, sections = sections)
 
-        viewModelScope.launch {
+        viewModelScope.launch(Dispatchers.IO) {
             observeStatuses.observeAll().collect { allStatuses ->
                 val statusMap = sections.associate { section ->
                     val key = "status_${surahId}_${section.id}"
@@ -72,17 +73,20 @@ class SectionListViewModel(
     }
 
     private fun playSection(section: Section) {
-        viewModelScope.launch {
+        viewModelScope.launch(Dispatchers.IO) {
             setLastPlayed(surahId, section.id)
             val currentStatus = _state.value.sectionStatuses[section.id]
             if (currentStatus == MemorizationStatus.NOT_STARTED) {
                 setStatus(surahId, section.id, MemorizationStatus.IN_PROGRESS)
             }
         }
+        val surah = _state.value.surah
         playerManager.play(
             surahId = surahId,
             sectionId = section.id,
-            audioFileName = section.audioFileName
+            audioFileName = section.audioFileName,
+            surahName = surah?.nameArabic ?: surah?.nameEnglish,
+            sectionInfo = "Ayahs ${section.startAyah} - ${section.endAyah}"
         )
     }
 

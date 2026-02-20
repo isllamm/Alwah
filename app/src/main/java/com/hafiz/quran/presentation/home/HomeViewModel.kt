@@ -1,5 +1,6 @@
 package com.hafiz.quran.presentation.home
 
+import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.hafiz.quran.data.player.AudioPlayerManager
@@ -12,16 +13,26 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+
+// --- Data ---
+data class QuickJuz(
+    val juzNumber: Int,
+    val surahCount: Int,
+    val hasAudio: Boolean
+)
 
 // --- State ---
 data class HomeState(
     val totalSurahs: Int = 0,
     val memorizedCount: Int = 0,
     val inProgressCount: Int = 0,
+    val notStartedCount: Int = 0,
     val lastPlayedSurah: Surah? = null,
     val lastPlayedSectionId: Int? = null,
-    val surahs: List<Surah> = emptyList()
+    val recentSurahs: List<Surah> = emptyList(),
+    val quickJuzList: List<QuickJuz> = emptyList()
 )
 
 // --- Intent ---
@@ -34,7 +45,8 @@ class HomeViewModel(
     private val getAllSurahs: GetAllSurahsUseCase,
     private val observeLastPlayed: ObserveLastPlayedUseCase,
     private val observeStatuses: ObserveMemorizationStatusUseCase,
-    private val playerManager: AudioPlayerManager
+    private val playerManager: AudioPlayerManager,
+    private val context: Context
 ) : ViewModel() {
 
     private val _state = MutableStateFlow(HomeState())
@@ -52,9 +64,29 @@ class HomeViewModel(
 
     private fun loadData() {
         val surahs = getAllSurahs()
-        _state.value = reduce(_state.value, surahs)
 
-        viewModelScope.launch {
+        // Build quick-access Juz list (only Juz with audio)
+        val surahsByJuz = surahs.groupBy { it.juzNumber }
+        val quickJuzList = (1..30).mapNotNull { juzNumber ->
+            val juzSurahs = surahsByJuz[juzNumber] ?: emptyList()
+            val hasAudio = juzSurahs.any { surah ->
+                surah.sections.any { section ->
+                    context.resources.getIdentifier(
+                        section.audioFileName, "raw", context.packageName
+                    ) != 0
+                }
+            }
+            if (hasAudio || juzSurahs.isNotEmpty()) {
+                QuickJuz(juzNumber, juzSurahs.size, hasAudio)
+            } else null
+        }
+
+        _state.value = _state.value.copy(
+            totalSurahs = surahs.size,
+            quickJuzList = quickJuzList
+        )
+
+        viewModelScope.launch(Dispatchers.IO) {
             combine(
                 observeStatuses.observeAll(),
                 observeLastPlayed()
@@ -78,20 +110,23 @@ class HomeViewModel(
                     }
                 }
 
+                // Get recently accessed surahs (surahs with any status set)
+                val activeSurahs = surahs.filter { surah ->
+                    surah.sections.any { section ->
+                        val key = "status_${surah.id}_${section.id}"
+                        statuses[key] != null && statuses[key] != MemorizationStatus.NOT_STARTED
+                    }
+                }.take(5)
+
                 _state.value = _state.value.copy(
                     memorizedCount = memorizedSurahs,
                     inProgressCount = inProgressSurahs,
+                    notStartedCount = surahs.size - memorizedSurahs - inProgressSurahs,
                     lastPlayedSurah = lastPlayed.surah,
-                    lastPlayedSectionId = lastPlayed.sectionId
+                    lastPlayedSectionId = lastPlayed.sectionId,
+                    recentSurahs = activeSurahs
                 )
             }
         }
-    }
-
-    private fun reduce(currentState: HomeState, surahs: List<Surah>): HomeState {
-        return currentState.copy(
-            totalSurahs = surahs.size,
-            surahs = surahs
-        )
     }
 }

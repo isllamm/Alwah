@@ -1,5 +1,15 @@
 package com.hafiz.quran.presentation.player
 
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -12,8 +22,10 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.CheckCircle
@@ -46,6 +58,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalLayoutDirection
@@ -70,33 +83,69 @@ fun PlayerScreen(
         modifier = Modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
+            .verticalScroll(rememberScrollState())
     ) {
-        // Top bar
+        // Top bar with "Now Playing" label
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(8.dp),
+                .padding(horizontal = 8.dp, vertical = 8.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             IconButton(onClick = onBackClick) {
-                Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null)
+                Icon(
+                    Icons.AutoMirrored.Filled.ArrowBack,
+                    contentDescription = "Back"
+                )
             }
             Spacer(modifier = Modifier.weight(1f))
+            Text(
+                text = stringResource(R.string.now_playing),
+                style = MaterialTheme.typography.titleSmall,
+                fontWeight = FontWeight.SemiBold,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Spacer(modifier = Modifier.weight(1f))
+            // Invisible spacer to center the title
+            Spacer(modifier = Modifier.size(48.dp))
         }
 
-        Spacer(modifier = Modifier.height(16.dp))
+        Spacer(modifier = Modifier.height(24.dp))
 
-        // Album art / decorative area
+        // Album art / decorative area — larger + pulse animation
         Box(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 40.dp),
             contentAlignment = Alignment.Center
         ) {
+            // Pulsing glow behind the card while playing
+            if (state.playerState.isPlaying) {
+                val infiniteTransition = rememberInfiniteTransition(label = "pulse")
+                val pulseScale by infiniteTransition.animateFloat(
+                    initialValue = 1f,
+                    targetValue = 1.06f,
+                    animationSpec = infiniteRepeatable(
+                        animation = tween(1200),
+                        repeatMode = RepeatMode.Reverse
+                    ),
+                    label = "pulse_scale"
+                )
+                Box(
+                    modifier = Modifier
+                        .size(280.dp)
+                        .scale(pulseScale)
+                        .clip(RoundedCornerShape(28.dp))
+                        .background(
+                            MaterialTheme.colorScheme.primary.copy(alpha = 0.15f)
+                        )
+                )
+            }
+
             Card(
-                modifier = Modifier.size(240.dp),
-                shape = RoundedCornerShape(24.dp),
-                elevation = CardDefaults.cardElevation(defaultElevation = 8.dp)
+                modifier = Modifier.size(280.dp),
+                shape = RoundedCornerShape(28.dp),
+                elevation = CardDefaults.cardElevation(defaultElevation = 12.dp)
             ) {
                 Box(
                     modifier = Modifier
@@ -126,7 +175,7 @@ fun PlayerScreen(
                             text = "﷽",
                             style = MaterialTheme.typography.headlineMedium,
                             color = MaterialTheme.colorScheme.secondary,
-                            fontSize = 28.sp
+                            fontSize = 24.sp
                         )
                     }
                 }
@@ -157,22 +206,38 @@ fun PlayerScreen(
             }
         }
 
-        Spacer(modifier = Modifier.height(24.dp))
+        Spacer(modifier = Modifier.height(28.dp))
 
-        // Seek bar
+        // Seek bar — smoothly animated
         Column(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 24.dp)
         ) {
-            val progress = if (state.duration > 0) {
+            val rawProgress = if (state.duration > 0) {
                 state.currentPosition.toFloat() / state.duration.toFloat()
             } else 0f
 
+            // Track whether user is dragging
+            var isDragging by remember { mutableStateOf(false) }
+            var dragProgress by remember { mutableStateOf(0f) }
+
+            // Smooth animation only when not dragging
+            val animatedProgress by animateFloatAsState(
+                targetValue = if (isDragging) dragProgress else rawProgress,
+                animationSpec = tween(durationMillis = if (isDragging) 0 else 500),
+                label = "seek_progress"
+            )
+
             Slider(
-                value = progress,
+                value = animatedProgress,
                 onValueChange = { value ->
-                    viewModel.onIntent(PlayerIntent.SeekTo((value * state.duration).toLong()))
+                    isDragging = true
+                    dragProgress = value
+                },
+                onValueChangeFinished = {
+                    viewModel.onIntent(PlayerIntent.SeekTo((dragProgress * state.duration).toLong()))
+                    isDragging = false
                 },
                 colors = SliderDefaults.colors(
                     thumbColor = MaterialTheme.colorScheme.secondary,
@@ -214,7 +279,7 @@ fun PlayerScreen(
             IconButton(onClick = { viewModel.onIntent(PlayerIntent.PlayPrevious) }) {
                 Icon(
                     Icons.Filled.SkipPrevious,
-                    contentDescription = null,
+                    contentDescription = "Previous",
                     modifier = mirrorModifier.then(Modifier.size(32.dp))
                 )
             }
@@ -222,11 +287,12 @@ fun PlayerScreen(
             IconButton(onClick = { viewModel.onIntent(PlayerIntent.SeekBackward) }) {
                 Icon(
                     Icons.Filled.Replay10,
-                    contentDescription = null,
+                    contentDescription = "Rewind 10s",
                     modifier = mirrorModifier.then(Modifier.size(32.dp))
                 )
             }
 
+            // Play/Pause with animated icon crossfade + pulse
             Box(
                 modifier = Modifier
                     .size(72.dp)
@@ -238,19 +304,27 @@ fun PlayerScreen(
                     onClick = { viewModel.onIntent(PlayerIntent.TogglePlayPause) },
                     modifier = Modifier.size(72.dp)
                 ) {
-                    Icon(
-                        imageVector = if (state.playerState.isPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
-                        contentDescription = null,
-                        modifier = Modifier.size(40.dp),
-                        tint = MaterialTheme.colorScheme.onSecondary
-                    )
+                    AnimatedContent(
+                        targetState = state.playerState.isPlaying,
+                        transitionSpec = {
+                            fadeIn(tween(200)) togetherWith fadeOut(tween(200))
+                        },
+                        label = "play_pause_icon"
+                    ) { isPlaying ->
+                        Icon(
+                            imageVector = if (isPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
+                            contentDescription = if (isPlaying) "Pause" else "Play",
+                            modifier = Modifier.size(40.dp),
+                            tint = MaterialTheme.colorScheme.onSecondary
+                        )
+                    }
                 }
             }
 
             IconButton(onClick = { viewModel.onIntent(PlayerIntent.SeekForward) }) {
                 Icon(
                     Icons.Filled.Forward10,
-                    contentDescription = null,
+                    contentDescription = "Forward 10s",
                     modifier = mirrorModifier.then(Modifier.size(32.dp))
                 )
             }
@@ -258,7 +332,7 @@ fun PlayerScreen(
             IconButton(onClick = { viewModel.onIntent(PlayerIntent.PlayNext) }) {
                 Icon(
                     Icons.Filled.SkipNext,
-                    contentDescription = null,
+                    contentDescription = "Next",
                     modifier = mirrorModifier.then(Modifier.size(32.dp))
                 )
             }
@@ -306,6 +380,9 @@ fun PlayerScreen(
                 )
             }
         }
+
+        // Bottom padding for scrollable content
+        Spacer(modifier = Modifier.height(32.dp))
     }
 }
 
@@ -348,6 +425,7 @@ private fun RepeatButton(
                     text = {
                         Text(
                             if (count == 0) stringResource(R.string.off) else "${count}x",
+                            style = MaterialTheme.typography.bodyMedium,
                             fontWeight = if (count == currentRepeat) FontWeight.Bold else FontWeight.Normal
                         )
                     },
@@ -398,6 +476,7 @@ private fun SpeedButton(
                     text = {
                         Text(
                             "${speed}x",
+                            style = MaterialTheme.typography.bodyMedium,
                             fontWeight = if (speed == currentSpeed) FontWeight.Bold else FontWeight.Normal
                         )
                     },

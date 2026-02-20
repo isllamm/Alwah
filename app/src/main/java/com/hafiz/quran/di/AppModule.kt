@@ -16,6 +16,7 @@ import com.hafiz.quran.presentation.home.HomeViewModel
 import com.hafiz.quran.presentation.player.PlayerViewModel
 import com.hafiz.quran.presentation.section.SectionListViewModel
 import com.hafiz.quran.presentation.settings.SettingsViewModel
+import com.hafiz.quran.presentation.surah.JuzListViewModel
 import com.hafiz.quran.presentation.surah.SurahListViewModel
 import org.koin.core.module.dsl.singleOf
 import org.koin.core.module.dsl.viewModel
@@ -40,8 +41,9 @@ val appModule = module {
     singleOf(::SetLastPlayedUseCase)
 
     // ViewModels
-    viewModelOf(::HomeViewModel)
-    viewModelOf(::SurahListViewModel)
+    viewModel { HomeViewModel(get(), get(), get(), get(), get()) }
+    viewModel { JuzListViewModel(get(), get()) }
+    viewModel { SurahListViewModel(get(), get()) }
     viewModel { params -> SectionListViewModel(params.get(), get(), get(), get(), get(), get(), get()) }
     viewModelOf(::PlayerViewModel)
     viewModelOf(::SettingsViewModel)

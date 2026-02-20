@@ -38,11 +38,19 @@
     <string name="auto_play_next">Auto-play next section</string>
     <string name="default_repeat">Default repeat count</string>
     <string name="sections">%1$d Sections</string>
-    <string name="of_surahs">of %1$d surahs</string>
+    <string name="of_surahs">%1$d surahs</string>
+    <string name="juz_number">Juz %1$d</string>
+    <string name="coming_soon">Coming Soon</string>
+    <string name="quran_memorization">Quran Memorization</string>
     <string name="playback">Playback</string>
+    <string name="now_playing">Now Playing</string>
     <string name="theme">Theme</string>
     <string name="light">Light</string>
     <string name="dark">Dark</string>
     <string name="system">System</string>
     <string name="off">Off</string>
+    <string name="quick_access">Quick Access</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="memorized_of_total">%1$d of %2$d surahs memorized</string>
+    <string name="start_memorizing_desc">Browse the Quran and begin your memorization journey</string>
 </resources>

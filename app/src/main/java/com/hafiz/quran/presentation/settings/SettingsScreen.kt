@@ -160,6 +160,7 @@ private fun OptionChip(
         label = {
             Text(
                 text = label,
+                style = MaterialTheme.typography.labelLarge,
                 fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal
             )
         },
