@@ -1,0 +1,57 @@
+﻿> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:checkDebugAarMetadata FAILED
+cmd : 
+At line:1 char:49
++ ... ojects\hafiz_quran" ; cmd /c 
+"gradlew.bat assembleDebug" 2>&1 | Out-F ...
++                           
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (: 
+   String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandErr 
+   or
+ 
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task 
+':app:checkDebugAarMetadata'.
+> Multiple build operations failed.
+      Could not move temporary workspace (C:\Us
+ers\iess\.gradle\caches\8.13\transforms\34fee93
+be2067c829e293cac01dcbd84-38fe24a0-f146-496d-ad
+d9-a3066b93702f) to immutable location (C:\User
+s\iess\.gradle\caches\8.13\transforms\34fee93be
+2067c829e293cac01dcbd84)
+      Could not move temporary workspace (C:\Us
+ers\iess\.gradle\caches\8.13\transforms\57d0899
+6fc814bf1875e187b4fd0df4e-0c1b5099-a581-4cf7-98
+29-6a0857778fcf) to immutable location (C:\User
+s\iess\.gradle\caches\8.13\transforms\57d08996f
+c814bf1875e187b4fd0df4e)
+   > Could not move temporary workspace (C:\Use
+rs\iess\.gradle\caches\8.13\transforms\34fee93b
+e2067c829e293cac01dcbd84-38fe24a0-f146-496d-add
+9-a3066b93702f) to immutable location (C:\Users
+\iess\.gradle\caches\8.13\transforms\34fee93be2
+067c829e293cac01dcbd84)
+   > Could not move temporary workspace (C:\Use
+rs\iess\.gradle\caches\8.13\transforms\57d08996
+fc814bf1875e187b4fd0df4e-0c1b5099-a581-4cf7-982
+9-6a0857778fcf) to immutable location (C:\Users
+\iess\.gradle\caches\8.13\transforms\57d08996fc
+814bf1875e187b4fd0df4e)
+
+* Try:
+> Run with --stacktrace option to get the 
+stack trace.
+> Run with --info or --debug option to get 
+more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 7s
+1 actionable task: 1 executed
